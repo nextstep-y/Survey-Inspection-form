@@ -1798,7 +1798,7 @@ body.br115-work .pier-combo { min-width:0 !important; }
 // ═══════════════════════════════════════════
 </script>
 <script src="assets/br115-surfaces.js?v=20261119-survey-check-1"></script>
-<script src="assets/br115-contract.js?v=20261119-survey-check-1"></script>
+<script src="assets/br115-contract.js?v=20261123-hide-criteria-1"></script>
 <script src="assets/br115-section-data.js?v=20261119-survey-check-1"></script>
 <script src="assets/br115-3d.js?v=20261119-survey-check-1"></script>
 <script src="assets/br115-drawing-pages.js?v=20261119-survey-check-1"></script>
@@ -9339,7 +9339,6 @@ function _xlsxBuildRows() {
     r=add(['Joint: '+(BR115Bottom.selected(pier)?.name || 'Unavailable')+' | '+(document.getElementById('br115-details')?.textContent || 'Chainage pending; Bottom RL excludes camber')],3,32);merge(r,1,r,15);
   }
   if(BR115Bottom.isWork(work)){const info=BR115Surfaces.methodInfo(BR115Bottom.selected(pier)?.sections||[]);r=add([info.reference+' | '+info.item+' | '+info.scope],3,30);merge(r,1,r,15);}
-  if(BR115Bottom.isWork(work)) BR115Contract.lines().forEach(text=>{r=add([text],3,30);merge(r,1,r,15);});
   _xlsxTableMatrix(document.getElementById('survey-table')).forEach((row, i) => add(row, i < 2 ? 6 : 3, 16));
 
   const elevVisible = document.getElementById('elev-section')?.style.display !== 'none' && document.getElementById('elev-body')?.children?.length;

@@ -30,11 +30,8 @@ window.BR115Contract=(()=>{
   ];
  }
  function render(){
-  let panel=document.getElementById('br115-contract-criteria');
-  if(!panel){panel=document.createElement('section');panel.id='br115-contract-criteria';document.getElementById('survey-table').before(panel);}
-  const enabled=BR115Bottom.isWork(document.getElementById('element').value);panel.hidden=!enabled;if(!enabled)return;
-  const title=document.createElement('b');title.textContent='BR115 — Contract survey / geometry criteria';
-  panel.replaceChildren(title);lines().forEach((text,i)=>{const line=document.createElement('div');line.textContent=text;if(text.startsWith('Source:'))line.className='br115-contract-source';panel.append(line);});
+  document.getElementById('br115-contract-criteria')?.remove();
  }
+
  return{source,clauses,projectLimit,barText,lines,render};
 })();
