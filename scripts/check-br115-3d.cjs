@@ -16,6 +16,7 @@ const out=await w.webContents.executeJavaScript(`(async()=>{
  openCanvasPreview();const enlarged=document.getElementById('canvas-preview').open;document.getElementById('canvas-preview').close();
  return{model,raw,top,rotated,plan,reset,enlarged,highlighted,cleared,controls:getComputedStyle(document.getElementById('canvas-view-controls')).display};
 })()`);
+for(const box of out.model.labelBoxes){assert.ok(['P2S','PS70S','PS70N','P2N'].includes(box.joint),'Visible Joint name missing');assert.ok(box.text.includes(box.id));}
 assert.deepEqual(out.model.points,out.raw);assert.equal(out.model.points.length,12);assert.equal(out.highlighted,out.top.points[1].id);assert.equal(out.cleared,true);
 for(const a of out.model.labelBoxes)for(const b of out.model.labelBoxes){if(a.id===b.id)continue;assert.ok(!(a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y),'Labels overlap: '+a.id+' / '+b.id);}assert.equal(out.rotated,true);assert.equal(out.plan,true);assert.equal(out.reset,true);assert.equal(out.enlarged,true);assert.equal(out.controls,'flex');assert.equal(out.top.points.length,12);assert.ok(out.top.points.every(p=>p.id.startsWith('T')));
 await new Promise(r=>setTimeout(r,150));fs.writeFileSync('/tmp/br115-3d-app.png',(await w.webContents.capturePage()).toPNG());
