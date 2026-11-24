@@ -1830,6 +1830,7 @@ body.br115-work .pier-combo { min-width:0 !important; }
 <script src="assets/pot-drawing-pages.js?v=20261112"></script>
 <script src="assets/pilecap-drawing-print.js?v=20261121-pile-deviate-1"></script>
 <script src="assets/blinding-elevation-print.js?v=20261116-vector"></script>
+<script src="assets/selected-view-print.js?v=20261124-1"></script>
 <script id="data-script">
 // MS/ITP Number: Element - Excel Program.xlsx, Sheet2 B2:C13, 2026-11-18.
 const WORK_ITP = {
@@ -9440,6 +9441,8 @@ async function printDoc() {
   const pier=currentPier?.id,work=document.getElementById('element').value;
   const jointSnapshot=BR115Bottom.isWork(work)?BR115Bottom.selected(currentPier)?.name:null;
   try{
+    if(!window.SelectedViewPrint)throw Error('Selected-view print module is unavailable. Please reload.');
+    const selectedView=await window.SelectedViewPrint.prepare(pier,work,canvasViewMode);
     const references=['Pier Head','Bearing Plinths','Pier Column (1st-Lift)','Pier Column (2nd Lift)','Pot Bearing',...BR115Surfaces.definitions.map(d=>d.work)].includes(work)?getWorkDrawingReferences(currentPier,work)?.refs:null;
     const attachment=await window.PilecapDrawingPrint.prepare(pier,work,references);
     if(work==='Blinding Concrete'&&!window.BlindingElevationPrint)throw Error('Elevation Check attachment module is unavailable. Please reload.');
@@ -9455,12 +9458,13 @@ async function printDoc() {
       if(!expected||!attachment||attachment.querySelectorAll('.drawing-print-page').length!==expected)
         throw Error('Drawing print module is out of date or drawing pages are missing. Reload the page and print again.');
     }
+    if(selectedView)document.body.appendChild(selectedView);
     if(attachment)document.body.appendChild(attachment);
     if(supplement)document.body.appendChild(supplement);
     if(attachment)await Promise.all([...attachment.querySelectorAll('img')].map(image=>image.decode()));
     if(document.fonts?.ready)await document.fonts.ready;
     _printFormDoc();
-  }catch(error){alert('Cannot print complete drawing package: '+error.message+'\nNo print was started.');}
+  }catch(error){window.SelectedViewPrint?.clear();alert('Cannot print complete drawing package: '+error.message+'\nNo print was started.');}
 }
 function _printFormDoc() {
   const pier = currentPier?.id || 'NSCR';
@@ -9675,6 +9679,7 @@ function _printFormDoc() {
   // Draw canvas (no axis swap needed - same as screen)
   if (currentPier) drawPileArray(currentPier);
   const restoreAfterPrint = () => {
+      window.SelectedViewPrint?.clear();
       document.title = 'NSCR CP N-03 — Survey Check Sheet';
       document.body.classList.remove('is-printing');
       document.body.classList.remove('structural-print');
