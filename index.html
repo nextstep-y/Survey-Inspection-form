@@ -8591,6 +8591,18 @@ function drawPileArray(pier) {
 // ═══════════════════════════════════════════
 // SURVEY TABLE
 // ═══════════════════════════════════════════
+function sortColumnFormPointRows(tbody, work) {
+  if (!_isColumnWork(work)) return;
+  const rows = [...tbody.children];
+  const key = row => String(row.cells[0]?.textContent || '').trim().match(/^(A)?(\d+)$/);
+  if (!rows.every(row => key(row))) return;
+  // Reorder form rows only. Keep point IDs, inputs and model arrays unchanged.
+  rows.sort((a, b) => {
+    const x = key(a), y = key(b);
+    return Number(!x[1]) - Number(!y[1]) || Number(x[2]) - Number(y[2]);
+  });
+  rows.forEach(row => tbody.appendChild(row));
+}
 function renderSurveyTable(pier) {
   document.body.classList.toggle('br115-work', BR115Bottom.isWork(document.getElementById('element').value));
   BR115Bottom.prepare(pier);
@@ -8817,6 +8829,7 @@ function renderSurveyTable(pier) {
     // Page break handled by printDoc() split logic
   });
 
+  sortColumnFormPointRows(tbody, work);
   document.getElementById('sum-total').textContent = pts.length;
   document.getElementById('table-title').textContent =
     `${work} — Point Measurement (${pts.length} points)`;
