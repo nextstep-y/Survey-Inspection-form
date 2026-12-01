@@ -1,0 +1,11 @@
+{
+  "reviewed": "2026-12-01",
+  "records": [
+    {"piers":["P-980NB"],"depth":2.150,"source":"NSCR-ITD-N03-ZWD-DWG-ST-023031-A.pdf","evidence":"Visually reviewed Elevation B: 2150 mm from RL A to shaft top; exact P-980NB packaged head reference."},
+    {"piers":["P-989","P-989L","P-989R"],"depth":2.400,"source":"NSCR-ITD-N03-ZWD-DWG-ST-021304-A.pdf","drawingTopPier":89.947,"drawingTopColumn":87.547,"evidence":"Visually reviewed: explicit 2400 mm and Top of Column RL 87.547. Elevation explicitly names P-989 (L) and (R). Two RL B values caused old text ambiguity."},
+    {"piers":["P-1102","P-1102L","P-1102R"],"depth":3.400,"source":"NSCR-ITD-N03-ZWD-DWG-ST-022102-A.pdf","drawingTopPier":116.850,"evidence":"Visually reviewed elevation and side elevation: 3400 mm from RL A to shaft top. Separate from rail-to-RL A 3400 mm."},
+    {"piers":["P-1103","P-1103L","P-1103R"],"depth":3.000,"source":"NSCR-ITD-N03-ZWD-DWG-ST-022109-B.pdf","drawingTopPier":116.850,"drawingTopColumn":113.850,"evidence":"Visually reviewed: explicit 3000 mm and Top of Column RL 113.850, L and R."},
+    {"piers":["P-1121","P-1121L","P-1121R"],"depth":2.400,"source":"NSCR-ITD-N03-ZWD-DWG-ST-022389-B.pdf","drawingTopPier":116.850,"drawingTopColumn":114.450,"evidence":"Visually reviewed: explicit 2400 mm and Top of Column RL 114.450, L and R."},
+    {"piers":["P-1139"],"depth":2.150,"source":"NSCR-ITD-N03-ZWD-DWG-ST-022514-A.pdf","drawingTopPier":114.460,"evidence":"Visually reviewed both elevations: 2150 mm, RL A 114.460; label collision prevented old RL A text extraction."}
+  ]
+}

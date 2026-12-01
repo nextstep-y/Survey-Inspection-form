@@ -1827,6 +1827,7 @@ body.br115-work .pier-combo { min-width:0 !important; }
 <script src="assets/pilecap-drawing-register.js?v=20261103"></script>
 <script src="assets/head-drawing-pages.js?v=20261104"></script>
 <script src="assets/column-drawing-pages.js?v=20261104"></script>
+<script src="assets/column-top-controls.js?v=20261201-1"></script>
 <script src="assets/pot-drawing-pages.js?v=20261112"></script>
 <script src="assets/pilecap-drawing-print.js?v=20261121-pile-deviate-1"></script>
 <script src="assets/blinding-elevation-print.js?v=20261116-vector"></script>
@@ -2394,13 +2395,27 @@ function getTopOfColumnElevation(pier) {
   return Number.isFinite(value) ? value : null;
 }
 
+function getColumnHeadDepth(pier) {
+  if (!pier) return null;
+  const topPier = getTopOfColumnElevation(pier);
+  const cap = pier.topCap, height = pier.columnHeightMm;
+  if (Number.isFinite(cap) && Number.isFinite(height) && height > 0 &&
+      Number.isFinite(topPier) && topPier - (cap + height / 1000) > 0 &&
+      topPier - (cap + height / 1000) < 6) return topPier - (cap + height / 1000);
+  const control = window.COLUMN_TOP_CONTROLS?.[String(pier.id).trim()];
+  return control && Number.isFinite(control.depth) && control.depth > 0 ? control.depth : null;
+}
+function getColumnShaftTopElevation(pier) {
+  const topPier = getTopOfColumnElevation(pier), depth = getColumnHeadDepth(pier);
+  return Number.isFinite(topPier) && Number.isFinite(depth) ? topPier - depth : null;
+}
 const WORK_ELEV = {
   'Bored Pile': p => p.cutoff,
   'Pile Deviate': p => p.cutoff,
   'Blinding Concrete': p => p.topCap,
   'Pile cap': p => p.topCap,
-  'Pier Column (1st-Lift)': p => p.topPier,
-  'Pier Column (2nd Lift)': p => p.topPier,
+  'Pier Column (1st-Lift)': p => getColumnShaftTopElevation(p),
+  'Pier Column (2nd Lift)': p => getColumnShaftTopElevation(p),
   'Pier Head': p => p.topPier,
   'Bearing Plinths': p => ['P-1092','P-1093'].includes(p.id)?null:(TRANSITION_BEARING_ELEVATION_OFFSETS[p.id] ? getTopOfColumnElevation(p) + TRANSITION_BEARING_ELEVATION_OFFSETS[p.id].up : getTopOfColumnElevation(p) + (BEARING_PLINTH_ELEV[getBearingType()] || 0) / 1000),
   'Elastomeric': p => ['P-1092','P-1093'].includes(p.id)?null:Object.prototype.hasOwnProperty.call(POT_BEARING_ELEMENT_ELEV_OFFSET, p.id)
@@ -8611,6 +8626,20 @@ function renderSurveyTable(pier) {
   const work = document.getElementById('element').value;
 
   // ── Set table-layout based on work type ──────────────────────────────────
+  let columnLevelNote = document.getElementById('column-level-note');
+  if (!columnLevelNote) {
+    columnLevelNote = document.createElement('div');
+    columnLevelNote.id = 'column-level-note';
+    columnLevelNote.style.cssText = 'font:11px Arial;padding:4px 8px;border:1px solid #bbcbd5;';
+    document.getElementById('survey-table').before(columnLevelNote);
+  }
+  columnLevelNote.hidden = !_isColumnWork(work) || isClarkStationElement(pier) || isSubstationPier(pier);
+  if (!columnLevelNote.hidden) {
+    const level = getColumnShaftTopElevation(pier), top = getTopOfColumnElevation(pier);
+    columnLevelNote.textContent = Number.isFinite(level)
+      ? `Top of Column = Top of Pier ${top.toFixed(3)} - head depth ${(top-level).toFixed(3)} = ${level.toFixed(3)} m`
+      : 'TOP OF COLUMN NOT VERIFIED: drawing head depth / column height required. Design elevation is blank.';
+  }
   const tbl = document.getElementById('survey-table');
   if (tbl) { tbl.style.tableLayout = 'fixed'; tbl.style.width = '100%'; }
 

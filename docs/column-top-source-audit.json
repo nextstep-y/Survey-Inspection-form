@@ -1,0 +1,5196 @@
+{
+  "built": "2026-12-01",
+  "sourceFiles": 716,
+  "confirmed": 374,
+  "unresolved": [
+    "P-1104"
+  ],
+  "details": [
+    {
+      "pier": "P-826",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020002-A.pdf",
+      "a": [
+        50.45
+      ],
+      "b": [
+        41.672
+      ],
+      "h": [
+        6628
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-827",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020009-A.pdf",
+      "a": [
+        50.65
+      ],
+      "b": [
+        41.702
+      ],
+      "h": [
+        6798
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-828",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020016-A.pdf",
+      "a": [
+        50.85
+      ],
+      "b": [
+        42.3
+      ],
+      "h": [
+        6400
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-829",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020023-A.pdf",
+      "a": [
+        51.05
+      ],
+      "b": [
+        42.446
+      ],
+      "h": [
+        6454
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-830",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020030-A.pdf",
+      "a": [
+        51.25
+      ],
+      "b": [
+        42.684
+      ],
+      "h": [
+        6416
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-831",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020037-A.pdf",
+      "a": [
+        51.45
+      ],
+      "b": [
+        42.699
+      ],
+      "h": [
+        6601
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-832",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020044-A.pdf",
+      "a": [
+        51.65
+      ],
+      "b": [
+        42.706
+      ],
+      "h": [
+        6794
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-833",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020051-B.pdf",
+      "a": [
+        51.85
+      ],
+      "b": [
+        43.001
+      ],
+      "h": [
+        6699
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-834",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020058-A.pdf",
+      "a": [
+        52.05
+      ],
+      "b": [
+        43.199
+      ],
+      "h": [
+        6701
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-835",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020065-A.pdf",
+      "a": [
+        52.25
+      ],
+      "b": [
+        43.648
+      ],
+      "h": [
+        6452
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-836",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020072-A.pdf",
+      "a": [
+        52.45
+      ],
+      "b": [
+        43.845
+      ],
+      "h": [
+        6455
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-837",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020079-A.pdf",
+      "a": [
+        52.65
+      ],
+      "b": [
+        44.067
+      ],
+      "h": [
+        6433
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-838",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020086-A.pdf",
+      "a": [
+        52.85
+      ],
+      "b": [
+        44.289
+      ],
+      "h": [
+        6411
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-839",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020093-A.pdf",
+      "a": [
+        53.05
+      ],
+      "b": [
+        44.51
+      ],
+      "h": [
+        6390
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-840",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020100-B.pdf",
+      "a": [
+        53.25
+      ],
+      "b": [
+        44.732
+      ],
+      "h": [
+        6368
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-841",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020107-A.pdf",
+      "a": [
+        53.45
+      ],
+      "b": [
+        44.954
+      ],
+      "h": [
+        6346
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-842",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020114-B.pdf",
+      "a": [
+        53.65
+      ],
+      "b": [
+        45.176
+      ],
+      "h": [
+        6324
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-843",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020121-B.pdf",
+      "a": [
+        53.85
+      ],
+      "b": [
+        45.422
+      ],
+      "h": [
+        6278
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-844",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020128-B.pdf",
+      "a": [
+        54.05
+      ],
+      "b": [
+        45.619
+      ],
+      "h": [
+        6281
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-845",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020135-B.pdf",
+      "a": [
+        54.25
+      ],
+      "b": [
+        45.841
+      ],
+      "h": [
+        6259
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-846",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020142-B.pdf",
+      "a": [
+        54.45
+      ],
+      "b": [
+        46.063
+      ],
+      "h": [
+        6237
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-847",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020149-B.pdf",
+      "a": [
+        54.65
+      ],
+      "b": [
+        46.772
+      ],
+      "h": [
+        5728
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-848",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020156-B.pdf",
+      "a": [
+        54.85
+      ],
+      "b": [
+        46.523
+      ],
+      "h": [
+        6177
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-849",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020163-B.pdf",
+      "a": [
+        55.05
+      ],
+      "b": [
+        46.8
+      ],
+      "h": [
+        6100
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-850",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020170-B.pdf",
+      "a": [
+        55.25
+      ],
+      "b": [
+        47.5
+      ],
+      "h": [
+        5600
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-851",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020177-A.pdf",
+      "a": [
+        55.45
+      ],
+      "b": [
+        47.814
+      ],
+      "h": [
+        5486
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-852",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020184-A.pdf",
+      "a": [
+        55.65
+      ],
+      "b": [
+        47.74
+      ],
+      "h": [
+        5760
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-853",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020191-A.pdf",
+      "a": [
+        55.85
+      ],
+      "b": [
+        48.071
+      ],
+      "h": [
+        5629
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-854",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020198-A.pdf",
+      "a": [
+        56.05
+      ],
+      "b": [
+        47.97
+      ],
+      "h": [
+        5930
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-855",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020205-A.pdf",
+      "a": [
+        56.25
+      ],
+      "b": [
+        48.329
+      ],
+      "h": [
+        5771
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-856",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020212-A.pdf",
+      "a": [
+        56.45
+      ],
+      "b": [
+        48.849
+      ],
+      "h": [
+        5451
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-857",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020219-A.pdf",
+      "a": [
+        56.65
+      ],
+      "b": [
+        49.191
+      ],
+      "h": [
+        5309
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-858",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020226-A.pdf",
+      "a": [
+        56.85
+      ],
+      "b": [
+        49.397
+      ],
+      "h": [
+        5303
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-859",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020233-A.pdf",
+      "a": [
+        57.05
+      ],
+      "b": [
+        49.406
+      ],
+      "h": [
+        5494
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-860",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020240-A.pdf",
+      "a": [
+        57.25
+      ],
+      "b": [
+        49.483
+      ],
+      "h": [
+        5617
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-861",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020247-A.pdf",
+      "a": [
+        57.45
+      ],
+      "b": [
+        49.438
+      ],
+      "h": [
+        5862
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-862",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020254-A.pdf",
+      "a": [
+        57.65
+      ],
+      "b": [
+        50.127
+      ],
+      "h": [
+        5373
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-863",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020261-A.pdf",
+      "a": [
+        57.85
+      ],
+      "b": [
+        50.223
+      ],
+      "h": [
+        5477
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-864",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020268-A.pdf",
+      "a": [
+        58.05
+      ],
+      "b": [
+        50.408
+      ],
+      "h": [
+        5492
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-865",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020275-A.pdf",
+      "a": [
+        58.25
+      ],
+      "b": [
+        50.829
+      ],
+      "h": [
+        5271
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-866",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020282-A.pdf",
+      "a": [
+        58.45
+      ],
+      "b": [
+        51.21
+      ],
+      "h": [
+        5090
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-867",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020289-A.pdf",
+      "a": [
+        58.65
+      ],
+      "b": [
+        51.401
+      ],
+      "h": [
+        5099
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-868",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020296-A.pdf",
+      "a": [
+        58.85
+      ],
+      "b": [
+        51.835
+      ],
+      "h": [
+        4865
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-869",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020303-A.pdf",
+      "a": [
+        59.05
+      ],
+      "b": [
+        52.117
+      ],
+      "h": [
+        4783
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-870",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020310-A.pdf",
+      "a": [
+        59.25
+      ],
+      "b": [
+        52.064
+      ],
+      "h": [
+        5036
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-871",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020317-A.pdf",
+      "a": [
+        59.45
+      ],
+      "b": [
+        52.115
+      ],
+      "h": [
+        5185
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-872",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020324-A.pdf",
+      "a": [
+        59.65
+      ],
+      "b": [
+        52.268
+      ],
+      "h": [
+        5232
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-873",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020331-A.pdf",
+      "a": [
+        59.85
+      ],
+      "b": [
+        52.089
+      ],
+      "h": [
+        5611
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-874",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020338-A.pdf",
+      "a": [
+        60.05
+      ],
+      "b": [
+        52.168
+      ],
+      "h": [
+        5732
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-875",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020345-B.pdf",
+      "a": [
+        60.25
+      ],
+      "b": [
+        52.144
+      ],
+      "h": [
+        5956
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-876",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020352-B.pdf",
+      "a": [
+        60.45
+      ],
+      "b": [
+        52
+      ],
+      "h": [
+        6300
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-877",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020359-A.pdf",
+      "a": [
+        60.65
+      ],
+      "b": [
+        52.382
+      ],
+      "h": [
+        6118
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-878",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020366-A.pdf",
+      "a": [
+        60.85
+      ],
+      "b": [
+        53.632
+      ],
+      "h": [
+        5068
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-879",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020373-A.pdf",
+      "a": [
+        61.101
+      ],
+      "b": [
+        53.525
+      ],
+      "h": [
+        5426
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-880",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020380-A.pdf",
+      "a": [
+        61.5
+      ],
+      "b": [
+        53.732
+      ],
+      "h": [
+        5618
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-881",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020387-A.pdf",
+      "a": [
+        61.9
+      ],
+      "b": [
+        53.938
+      ],
+      "h": [
+        5812
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-882",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020394-A.pdf",
+      "a": [
+        62.3
+      ],
+      "b": [
+        54.145
+      ],
+      "h": [
+        6005
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-883",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020401-A.pdf",
+      "a": [
+        62.7
+      ],
+      "b": [
+        54.352
+      ],
+      "h": [
+        6198
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-884",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020408-A.pdf",
+      "a": [
+        63.1
+      ],
+      "b": [
+        54.559
+      ],
+      "h": [
+        6391
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-885",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020415-B.pdf",
+      "a": [
+        63.5
+      ],
+      "b": [
+        54.765
+      ],
+      "h": [
+        6585
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-886",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020422-B.pdf",
+      "a": [
+        63.9
+      ],
+      "b": [
+        54.946
+      ],
+      "h": [
+        6804
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-887",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020429-B.pdf",
+      "a": [
+        64.25
+      ],
+      "b": [
+        55.153
+      ],
+      "h": [
+        6947
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-888",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020436-A.pdf",
+      "a": [
+        64.341
+      ],
+      "b": [
+        55.287
+      ],
+      "h": [
+        6154
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-889",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020443 - RevB.pdf",
+      "a": [
+        62.54
+      ],
+      "b": [
+        55.596
+      ],
+      "h": [
+        4044
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-890",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020450 - RevB.pdf",
+      "a": [
+        62.54
+      ],
+      "b": [
+        55.571
+      ],
+      "h": [
+        4069
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-891",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020457-C.pdf",
+      "a": [
+        64.403
+      ],
+      "b": [
+        55.4
+      ],
+      "h": [
+        6103
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-893",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020471-A.pdf",
+      "a": [
+        64.6
+      ],
+      "b": [
+        51.634
+      ],
+      "h": [
+        10816
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-894",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020478-A.pdf",
+      "a": [
+        64.6
+      ],
+      "b": [
+        54.865
+      ],
+      "h": [
+        7585
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-895",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020485-A.pdf",
+      "a": [
+        64.6
+      ],
+      "b": [
+        56.199
+      ],
+      "h": [
+        6251
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-896",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020492-A.pdf",
+      "a": [
+        64.6
+      ],
+      "b": [
+        56.699
+      ],
+      "h": [
+        5751
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-897",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020499-A.pdf",
+      "a": [
+        64.7
+      ],
+      "b": [
+        56.9
+      ],
+      "h": [
+        5650
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-898",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020506-A.pdf",
+      "a": [
+        64.9
+      ],
+      "b": [
+        56.9
+      ],
+      "h": [
+        5850
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-899",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020513-A.pdf",
+      "a": [
+        65.1
+      ],
+      "b": [
+        57
+      ],
+      "h": [
+        5950
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-900",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020520-A.pdf",
+      "a": [
+        65.3
+      ],
+      "b": [
+        57.013
+      ],
+      "h": [
+        6137
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-901",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020527-A.pdf",
+      "a": [
+        65.5
+      ],
+      "b": [
+        57.317
+      ],
+      "h": [
+        6033
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-902",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020534-A.pdf",
+      "a": [
+        65.7
+      ],
+      "b": [
+        57.501
+      ],
+      "h": [
+        6049
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-903",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020541-A.pdf",
+      "a": [
+        65.9
+      ],
+      "b": [
+        57.685
+      ],
+      "h": [
+        6065
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-904",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020548-C.pdf",
+      "a": [
+        66.1
+      ],
+      "b": [
+        53.15
+      ],
+      "h": [
+        10800
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-905",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020555 - RevC.pdf",
+      "a": [
+        66.3
+      ],
+      "b": [
+        53.37
+      ],
+      "h": [
+        10780
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-906",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020562-C.pdf",
+      "a": [
+        66.5
+      ],
+      "b": [
+        53.59
+      ],
+      "h": [
+        10760
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-907",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020569 - RevC.pdf",
+      "a": [
+        66.7
+      ],
+      "b": [
+        53.73
+      ],
+      "h": [
+        10820
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-908",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020576-C.pdf",
+      "a": [
+        66.9
+      ],
+      "b": [
+        53.98
+      ],
+      "h": [
+        10770
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-909",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020583 - RevD.pdf",
+      "a": [
+        67.1
+      ],
+      "b": [
+        54.25
+      ],
+      "h": [
+        10700
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-910",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020590-C.pdf",
+      "a": [
+        67.3
+      ],
+      "b": [
+        54.24
+      ],
+      "h": [
+        10910
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-911",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020597-A.pdf",
+      "a": [
+        67.5
+      ],
+      "b": [
+        59.951
+      ],
+      "h": [
+        5399
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-912",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020604-A.pdf",
+      "a": [
+        67.7
+      ],
+      "b": [
+        60.8
+      ],
+      "h": [
+        4750
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-913",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020611-A.pdf",
+      "a": [
+        67.9
+      ],
+      "b": [
+        60.799
+      ],
+      "h": [
+        4951
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-914",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020618-A.pdf",
+      "a": [
+        68.1
+      ],
+      "b": [
+        61.151
+      ],
+      "h": [
+        4799
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-915",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020625-A.pdf",
+      "a": [
+        68.3
+      ],
+      "b": [
+        61.655
+      ],
+      "h": [
+        4495
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-916",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020632-A.pdf",
+      "a": [
+        68.5
+      ],
+      "b": [
+        61.753
+      ],
+      "h": [
+        4597
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-917",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020639-A.pdf",
+      "a": [
+        68.7
+      ],
+      "b": [
+        62.369
+      ],
+      "h": [
+        4181
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-918",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020646-A.pdf",
+      "a": [
+        68.9
+      ],
+      "b": [
+        61.906
+      ],
+      "h": [
+        4844
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-919",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020653-A.pdf",
+      "a": [
+        69.1
+      ],
+      "b": [
+        62.649
+      ],
+      "h": [
+        4301
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-920",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020660-A.pdf",
+      "a": [
+        69.425
+      ],
+      "b": [
+        62.699
+      ],
+      "h": [
+        4576
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-921",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020667-A.pdf",
+      "a": [
+        69.825
+      ],
+      "b": [
+        62.692
+      ],
+      "h": [
+        4983
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-922",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020674-A.pdf",
+      "a": [
+        70.225
+      ],
+      "b": [
+        62.602
+      ],
+      "h": [
+        5473
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-923",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020681-A.pdf",
+      "a": [
+        70.625
+      ],
+      "b": [
+        63.529
+      ],
+      "h": [
+        4946
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-924",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020688-A.pdf",
+      "a": [
+        71.025
+      ],
+      "b": [
+        63.753
+      ],
+      "h": [
+        5122
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-925",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020695-A.pdf",
+      "a": [
+        71.425
+      ],
+      "b": [
+        63.86
+      ],
+      "h": [
+        5415
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-926",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020702-B.pdf",
+      "a": [
+        71.825
+      ],
+      "b": [
+        64.094
+      ],
+      "h": [
+        5581
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-927",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020709-B.pdf",
+      "a": [
+        72.225
+      ],
+      "b": [
+        64.487
+      ],
+      "h": [
+        5588
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-928",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020716-B.pdf",
+      "a": [
+        72.625
+      ],
+      "b": [
+        64.286
+      ],
+      "h": [
+        6189
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-929",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020723-B.pdf",
+      "a": [
+        73.025
+      ],
+      "b": [
+        64.4
+      ],
+      "h": [
+        6475
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-930",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020730-B.pdf",
+      "a": [
+        73.425
+      ],
+      "b": [
+        64.697
+      ],
+      "h": [
+        6578
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-931",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020737-B.pdf",
+      "a": [
+        73.825
+      ],
+      "b": [
+        65.334
+      ],
+      "h": [
+        6341
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-932",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020744-A.pdf",
+      "a": [
+        74.225
+      ],
+      "b": [
+        65.666
+      ],
+      "h": [
+        6409
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-933",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020751-B.pdf",
+      "a": [
+        74.625
+      ],
+      "b": [
+        65.92
+      ],
+      "h": [
+        6555
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-934",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020758-A.pdf",
+      "a": [
+        74.975
+      ],
+      "b": [
+        66.03
+      ],
+      "h": [
+        6795
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-935",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020765-A.pdf",
+      "a": [
+        75.325
+      ],
+      "b": [
+        66.326
+      ],
+      "h": [
+        6849
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-936",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020772-A.pdf",
+      "a": [
+        75.675
+      ],
+      "b": [
+        66.681
+      ],
+      "h": [
+        6844
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-937",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020779-A.pdf",
+      "a": [
+        76.025
+      ],
+      "b": [
+        66.411
+      ],
+      "h": [
+        7464
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-938",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020786-A.pdf",
+      "a": [
+        76.425
+      ],
+      "b": [
+        67.542
+      ],
+      "h": [
+        6733
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-939",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020793-A.pdf",
+      "a": [
+        76.825
+      ],
+      "b": [
+        67.166
+      ],
+      "h": [
+        7509
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-940",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020800-A.pdf",
+      "a": [
+        77.225
+      ],
+      "b": [
+        67.6
+      ],
+      "h": [
+        7475
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-941",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020807-A.pdf",
+      "a": [
+        77.625
+      ],
+      "b": [
+        68.138
+      ],
+      "h": [
+        7337
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-942",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020814-A.pdf",
+      "a": [
+        78.025
+      ],
+      "b": [
+        68.661
+      ],
+      "h": [
+        7214
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-943",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020821-A.pdf",
+      "a": [
+        78.425
+      ],
+      "b": [
+        69.072
+      ],
+      "h": [
+        7203
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-944",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020828-A.pdf",
+      "a": [
+        78.825
+      ],
+      "b": [
+        69.16
+      ],
+      "h": [
+        7515
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-945",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020835-A.pdf",
+      "a": [
+        79.225
+      ],
+      "b": [
+        69.689
+      ],
+      "h": [
+        7386
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-946",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020842-A.pdf",
+      "a": [
+        79.625
+      ],
+      "b": [
+        69.533
+      ],
+      "h": [
+        7942
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-947",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020849-A.pdf",
+      "a": [
+        79.925
+      ],
+      "b": [
+        70.256
+      ],
+      "h": [
+        7519
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-948",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020856-A.pdf",
+      "a": [
+        80.225
+      ],
+      "b": [
+        70.307
+      ],
+      "h": [
+        7768
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-949",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020863 - RevA.pdf",
+      "a": [
+        80.625
+      ],
+      "b": [
+        70.437
+      ],
+      "h": [
+        8038
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-950",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020870-A.pdf",
+      "a": [
+        80.925
+      ],
+      "b": [
+        70.863
+      ],
+      "h": [
+        7912
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-951",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020877-A.pdf",
+      "a": [
+        81.225
+      ],
+      "b": [
+        70.907
+      ],
+      "h": [
+        8168
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-952",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020884-A.pdf",
+      "a": [
+        81.525
+      ],
+      "b": [
+        70.9
+      ],
+      "h": [
+        8475
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-953",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020891-A.pdf",
+      "a": [
+        81.925
+      ],
+      "b": [
+        71.181
+      ],
+      "h": [
+        8594
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-954",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020898-A.pdf",
+      "a": [
+        82.325
+      ],
+      "b": [
+        71.675
+      ],
+      "h": [
+        8500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-955",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020905 - RevA.pdf",
+      "a": [
+        82.725
+      ],
+      "b": [
+        71.593
+      ],
+      "h": [
+        8982
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-956",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020912-B.pdf",
+      "a": [
+        83.125
+      ],
+      "b": [
+        71.8
+      ],
+      "h": [
+        9175
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-957",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020919-B.pdf",
+      "a": [
+        83.525
+      ],
+      "b": [
+        71.905
+      ],
+      "h": [
+        9470
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-958",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020926-A.pdf",
+      "a": [
+        83.924
+      ],
+      "b": [
+        72.19
+      ],
+      "h": [
+        9584
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-959",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020933-A.pdf",
+      "a": [
+        84.175
+      ],
+      "b": [
+        72.258
+      ],
+      "h": [
+        9767
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-960",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020940-A.pdf",
+      "a": [
+        84.375
+      ],
+      "b": [
+        72.6
+      ],
+      "h": [
+        9625
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-961",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020947-A.pdf",
+      "a": [
+        84.575
+      ],
+      "b": [
+        72.682
+      ],
+      "h": [
+        9743
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-962",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020954.pdf",
+      "a": [
+        84.775
+      ],
+      "b": [
+        72.719
+      ],
+      "h": [
+        9906
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-963",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020961-A.pdf",
+      "a": [
+        84.975
+      ],
+      "b": [
+        73.041
+      ],
+      "h": [
+        9784
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-964",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020968.pdf",
+      "a": [
+        85.175
+      ],
+      "b": [
+        73.568
+      ],
+      "h": [
+        9457
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-965",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020975-A.pdf",
+      "a": [
+        85.35
+      ],
+      "b": [
+        73.698
+      ],
+      "h": [
+        9502
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-966",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020982-B.pdf",
+      "a": [
+        85.36
+      ],
+      "b": [
+        73.818
+      ],
+      "h": [
+        8042
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-967",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020989.pdf",
+      "a": [
+        85.725
+      ],
+      "b": [
+        74.212
+      ],
+      "h": [
+        8013
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-967A",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-020996-A.pdf",
+      "a": [
+        85.875
+      ],
+      "b": [
+        74.559
+      ],
+      "h": [
+        7816
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-968",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021003-B.pdf",
+      "a": [
+        86.025
+      ],
+      "b": [
+        74.665
+      ],
+      "h": [
+        7860
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-969",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021010-B.pdf",
+      "a": [
+        86.175
+      ],
+      "b": [
+        74.813
+      ],
+      "h": [
+        7862
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-970",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021017-A.pdf",
+      "a": [
+        86.402
+      ],
+      "b": [
+        75.154
+      ],
+      "h": [
+        9098
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-971",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021024-B.pdf",
+      "a": [
+        86.808
+      ],
+      "b": [
+        75.36
+      ],
+      "h": [
+        9298
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-972",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021031-C.pdf",
+      "a": [
+        87.163
+      ],
+      "b": [
+        75.308
+      ],
+      "h": [
+        9705
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-973",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021038-01.pdf",
+      "a": [
+        87.519
+      ],
+      "b": [
+        75.8
+      ],
+      "h": [
+        9569
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-974",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021045-B.pdf",
+      "a": [
+        87.924
+      ],
+      "b": [
+        75.8
+      ],
+      "h": [
+        9624
+      ],
+      "depth": 2.5
+    },
+    {
+      "pier": "P-975",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021052-B.pdf",
+      "a": [
+        88.28
+      ],
+      "b": [
+        75.625
+      ],
+      "h": [
+        9155
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-976",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021060-B.pdf",
+      "a": [
+        88.559
+      ],
+      "b": [
+        76.226
+      ],
+      "h": [
+        9933
+      ],
+      "depth": 2.4
+    },
+    {
+      "pier": "P-977",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021067-C.pdf",
+      "a": [
+        88.838
+      ],
+      "b": [
+        75.518
+      ],
+      "h": [
+        10320
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-978",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021073-01.pdf",
+      "a": [
+        89.143
+      ],
+      "b": [
+        76.096
+      ],
+      "h": [
+        10897
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-978NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021080-A.pdf",
+      "a": [
+        89.145
+      ],
+      "b": [
+        76.096
+      ],
+      "h": [
+        10899
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-978SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021087-B.pdf",
+      "a": [
+        89.145
+      ],
+      "b": [
+        76.096
+      ],
+      "h": [
+        10899
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-979",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021094-01.pdf",
+      "a": [
+        89.543
+      ],
+      "b": [
+        76.574
+      ],
+      "h": [
+        10819
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-979NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021101.pdf",
+      "a": [
+        89.544
+      ],
+      "b": [
+        76.574
+      ],
+      "h": [
+        10820
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-979SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021107-A.pdf",
+      "a": [
+        89.544
+      ],
+      "b": [
+        76.574
+      ],
+      "h": [
+        10820
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-980",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021114.pdf",
+      "a": [
+        89.739
+      ],
+      "b": [
+        76.592
+      ],
+      "h": [
+        10997
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-980NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021121.pdf",
+      "a": [
+        89.739
+      ],
+      "b": [
+        76.592
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-980SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021128-B.pdf",
+      "a": [
+        89.739
+      ],
+      "b": [
+        76.592
+      ],
+      "h": [
+        10997
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-981",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021135-C.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-981NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021142.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-981SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021149-C.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-982",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021156.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        77.8
+      ],
+      "h": [
+        9791
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-982NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021163.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        77.8
+      ],
+      "h": [
+        9791
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-982SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021170-A.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        77.8
+      ],
+      "h": [
+        9791
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-983",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021177-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-983NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021184-C.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-983SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021191-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-984",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021198-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-984NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021205.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-984SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021212-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        75.9
+      ],
+      "h": [
+        11691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-985",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021219-D.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        79.447
+      ],
+      "h": [
+        8144
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-985NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021226.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        79.447
+      ],
+      "h": [
+        8144
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-985SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021233-D.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        79.447
+      ],
+      "h": [
+        8144
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-986",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021240-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        78.9
+      ],
+      "h": [
+        8691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-986NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021247-C.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        78.9
+      ],
+      "h": [
+        8691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-986SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021254-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        78.9
+      ],
+      "h": [
+        8691
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-987",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021261-B.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        79.598
+      ],
+      "h": [
+        7993
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-987NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021268.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        79.598
+      ],
+      "h": [
+        7993
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-987SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021275-A.pdf",
+      "a": [
+        89.741
+      ],
+      "b": [
+        79.598
+      ],
+      "h": [
+        7993
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-988",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021282-C.pdf",
+      "a": [
+        89.761
+      ],
+      "b": [
+        80.261
+      ],
+      "h": [
+        7350
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-988NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021289.pdf",
+      "a": [
+        89.76
+      ],
+      "b": [
+        80.261
+      ],
+      "h": [
+        7349
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-988SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021296-A.pdf",
+      "a": [
+        89.76
+      ],
+      "b": [
+        80.261
+      ],
+      "h": [
+        7349
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-989",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021304-A.pdf",
+      "a": [
+        89.947
+      ],
+      "b": [
+        80.703,
+        80.405
+      ],
+      "h": [
+        7142
+      ]
+    },
+    {
+      "pier": "P-990",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021310-A.pdf",
+      "a": [
+        90.085
+      ],
+      "b": [
+        81.125
+      ],
+      "h": [
+        5460
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-991",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021317-A.pdf",
+      "a": [
+        90.23
+      ],
+      "b": [
+        81.47
+      ],
+      "h": [
+        6260
+      ],
+      "depth": 2.5
+    },
+    {
+      "pier": "P-991A",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021324-A.pdf",
+      "a": [
+        90.367
+      ],
+      "b": [
+        81.822
+      ],
+      "h": [
+        6395
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-992",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021331-A.pdf",
+      "a": [
+        89.905
+      ],
+      "b": [
+        82.842
+      ],
+      "h": [
+        4163
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-993",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021338-B.pdf",
+      "a": [
+        90.372
+      ],
+      "b": [
+        83.687
+      ],
+      "h": [
+        3785
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-994",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021345-A.pdf",
+      "a": [
+        91.347
+      ],
+      "b": [
+        83.417
+      ],
+      "h": [
+        5780
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-995",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021352-A.pdf",
+      "a": [
+        91.697
+      ],
+      "b": [
+        84.125
+      ],
+      "h": [
+        5422
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-996",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021359-A.pdf",
+      "a": [
+        92.047
+      ],
+      "b": [
+        84.435
+      ],
+      "h": [
+        5462
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-997",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021366-A.pdf",
+      "a": [
+        92.447
+      ],
+      "b": [
+        84.549
+      ],
+      "h": [
+        5748
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-998",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021373-A.pdf",
+      "a": [
+        92.847
+      ],
+      "b": [
+        85.08
+      ],
+      "h": [
+        5617
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-999",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021380-A.pdf",
+      "a": [
+        93.197
+      ],
+      "b": [
+        85.479
+      ],
+      "h": [
+        5568
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1000",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021387-A.pdf",
+      "a": [
+        93.547
+      ],
+      "b": [
+        85.28
+      ],
+      "h": [
+        6117
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1001",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021394-A.pdf",
+      "a": [
+        93.897
+      ],
+      "b": [
+        86.725
+      ],
+      "h": [
+        5022
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1002",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021401 - RevA.pdf",
+      "a": [
+        94.297
+      ],
+      "b": [
+        86.315
+      ],
+      "h": [
+        5832
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1003",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021408-A.pdf",
+      "a": [
+        94.697
+      ],
+      "b": [
+        86.4
+      ],
+      "h": [
+        6147
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1004",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021415-A.pdf",
+      "a": [
+        95.097
+      ],
+      "b": [
+        86.93
+      ],
+      "h": [
+        6017
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1005",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021422-A.pdf",
+      "a": [
+        95.497
+      ],
+      "b": [
+        87.44
+      ],
+      "h": [
+        5907
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1006",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021429-A.pdf",
+      "a": [
+        95.897
+      ],
+      "b": [
+        88.127
+      ],
+      "h": [
+        5620
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1007",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021436-A.pdf",
+      "a": [
+        96.297
+      ],
+      "b": [
+        88.05
+      ],
+      "h": [
+        6097
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1008",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021443-A.pdf",
+      "a": [
+        96.697
+      ],
+      "b": [
+        88.1
+      ],
+      "h": [
+        6447
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1009",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021450-A.pdf",
+      "a": [
+        97.097
+      ],
+      "b": [
+        88.133
+      ],
+      "h": [
+        6814
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1010",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021457-A.pdf",
+      "a": [
+        97.447
+      ],
+      "b": [
+        88.227
+      ],
+      "h": [
+        7070
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1011",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021464-A.pdf",
+      "a": [
+        97.797
+      ],
+      "b": [
+        88.73
+      ],
+      "h": [
+        6917
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1012",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021471 - RevB.pdf",
+      "a": [
+        98.147
+      ],
+      "b": [
+        88.821
+      ],
+      "h": [
+        7176
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1013",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021478-A.pdf",
+      "a": [
+        98.497
+      ],
+      "b": [
+        89.465
+      ],
+      "h": [
+        6882
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1014",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021485-A.pdf",
+      "a": [
+        98.897
+      ],
+      "b": [
+        89.8
+      ],
+      "h": [
+        6947
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1015",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021492-A.pdf",
+      "a": [
+        99.247
+      ],
+      "b": [
+        89.956
+      ],
+      "h": [
+        7141
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1016",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021499-A.pdf",
+      "a": [
+        99.597
+      ],
+      "b": [
+        90.017
+      ],
+      "h": [
+        7430
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1017",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021506-A.pdf",
+      "a": [
+        99.947
+      ],
+      "b": [
+        90.293
+      ],
+      "h": [
+        7504
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1018",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021513-C.pdf",
+      "a": [
+        100.297
+      ],
+      "b": [
+        90.281
+      ],
+      "h": [
+        7866
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1019",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021520-A.pdf",
+      "a": [
+        100.647
+      ],
+      "b": [
+        90.572
+      ],
+      "h": [
+        7925
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1020",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021527-D.pdf",
+      "a": [
+        100.997
+      ],
+      "b": [
+        90.773
+      ],
+      "h": [
+        8074
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1021",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021534-A.pdf",
+      "a": [
+        100.645
+      ],
+      "b": [
+        91.324
+      ],
+      "h": [
+        6421
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1022",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021541 - RevC.pdf",
+      "a": [
+        100.751
+      ],
+      "b": [
+        91.145
+      ],
+      "h": [
+        6706
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1023",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021548-A.pdf",
+      "a": [
+        101.411
+      ],
+      "b": [
+        91.2
+      ],
+      "h": [
+        8061
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1024",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021555-A.pdf",
+      "a": [
+        101.471
+      ],
+      "b": [
+        91.599
+      ],
+      "h": [
+        7722
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1025",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021562-A.pdf",
+      "a": [
+        101.536
+      ],
+      "b": [
+        91.832
+      ],
+      "h": [
+        7554
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1026",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021569-A.pdf",
+      "a": [
+        101.616
+      ],
+      "b": [
+        91.919
+      ],
+      "h": [
+        7547
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1027",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021576-A.pdf",
+      "a": [
+        101.696
+      ],
+      "b": [
+        91.7
+      ],
+      "h": [
+        7846
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1028",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021583-A.pdf",
+      "a": [
+        101.776
+      ],
+      "b": [
+        91.4
+      ],
+      "h": [
+        8226
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1029",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021590.pdf",
+      "a": [
+        101.856
+      ],
+      "b": [
+        91.599
+      ],
+      "h": [
+        8107
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1030",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021597-A.pdf",
+      "a": [
+        101.935
+      ],
+      "b": [
+        92.126
+      ],
+      "h": [
+        7659
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1031",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021604-A.pdf",
+      "a": [
+        102.015
+      ],
+      "b": [
+        91.999
+      ],
+      "h": [
+        7866
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1032",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021611-A.pdf",
+      "a": [
+        102.095
+      ],
+      "b": [
+        92.218
+      ],
+      "h": [
+        7727
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1033",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021618-A.pdf",
+      "a": [
+        102.165
+      ],
+      "b": [
+        92.794
+      ],
+      "h": [
+        7221
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1034",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021625-A.pdf",
+      "a": [
+        102.235
+      ],
+      "b": [
+        93.202
+      ],
+      "h": [
+        6883
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1035",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021632-A.pdf",
+      "a": [
+        102.305
+      ],
+      "b": [
+        93.341
+      ],
+      "h": [
+        6814
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1036",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021639-A.pdf",
+      "a": [
+        102.385
+      ],
+      "b": [
+        93.6
+      ],
+      "h": [
+        6635
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1037",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021646-A.pdf",
+      "a": [
+        102.465
+      ],
+      "b": [
+        93.801
+      ],
+      "h": [
+        6514
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1038",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021653-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        94
+      ],
+      "h": [
+        6350
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1039",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021660-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        94.101
+      ],
+      "h": [
+        6249
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1040",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021667 - RevA.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        94.643
+      ],
+      "h": [
+        5707
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1041",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021674-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        94.794
+      ],
+      "h": [
+        5556
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1042",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021681-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        95.111
+      ],
+      "h": [
+        5239
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1044",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021695-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        95.626
+      ],
+      "h": [
+        4724
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1045",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021702-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        95.718
+      ],
+      "h": [
+        4632
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1046",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021709-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        96.262
+      ],
+      "h": [
+        4088
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1047",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021716-A.pdf",
+      "a": [
+        102.5
+      ],
+      "b": [
+        95.999
+      ],
+      "h": [
+        4351
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1048",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021723-A.pdf",
+      "a": [
+        101.888
+      ],
+      "b": [
+        92.4
+      ],
+      "h": [
+        6588
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1049",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021730-A.pdf",
+      "a": [
+        99.31
+      ],
+      "b": [
+        86.197
+      ],
+      "h": [
+        10213
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1050",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021737 - RevA.pdf",
+      "a": [
+        100.03
+      ],
+      "b": [
+        86.197
+      ],
+      "h": [
+        10933
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1051",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021744-A.pdf",
+      "a": [
+        103.238
+      ],
+      "b": [
+        89.768
+      ],
+      "h": [
+        10570
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1052",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021751 - RevA.pdf",
+      "a": [
+        104.17
+      ],
+      "b": [
+        93.932
+      ],
+      "h": [
+        8088
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1053",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021758 - RevA.pdf",
+      "a": [
+        104.49
+      ],
+      "b": [
+        94.713
+      ],
+      "h": [
+        7627
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1054",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021765 - RevA.pdf",
+      "a": [
+        104.81
+      ],
+      "b": [
+        95.353
+      ],
+      "h": [
+        7307
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1055",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021772-A.pdf",
+      "a": [
+        105.13
+      ],
+      "b": [
+        95.882
+      ],
+      "h": [
+        7098
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1057",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021786-A.pdf",
+      "a": [
+        105.41
+      ],
+      "b": [
+        96.158
+      ],
+      "h": [
+        7102
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1058",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021793-A.pdf",
+      "a": [
+        105.69
+      ],
+      "b": [
+        96.099
+      ],
+      "h": [
+        7441
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1059",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021800-A.pdf",
+      "a": [
+        105.97
+      ],
+      "b": [
+        96.499
+      ],
+      "h": [
+        7321
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1060",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021807-A.pdf",
+      "a": [
+        106.25
+      ],
+      "b": [
+        96.824
+      ],
+      "h": [
+        7276
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1061",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021814-A.pdf",
+      "a": [
+        106.53
+      ],
+      "b": [
+        97.441
+      ],
+      "h": [
+        6939
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1062",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021821 - RevA.pdf",
+      "a": [
+        106.81
+      ],
+      "b": [
+        97.251
+      ],
+      "h": [
+        7409
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1063",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021828-A.pdf",
+      "a": [
+        107.13
+      ],
+      "b": [
+        97.622
+      ],
+      "h": [
+        7358
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1064",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021835-A.pdf",
+      "a": [
+        107.41
+      ],
+      "b": [
+        97.771
+      ],
+      "h": [
+        7489
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1065",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021842-A.pdf",
+      "a": [
+        107.69
+      ],
+      "b": [
+        97.599
+      ],
+      "h": [
+        7941
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1066",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021849-A.pdf",
+      "a": [
+        107.97
+      ],
+      "b": [
+        97.72
+      ],
+      "h": [
+        8100
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1067",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021856-A.pdf",
+      "a": [
+        108.25
+      ],
+      "b": [
+        97.93
+      ],
+      "h": [
+        8170
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1068",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021863 - RevA.pdf",
+      "a": [
+        108.53
+      ],
+      "b": [
+        97.927
+      ],
+      "h": [
+        8453
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1069",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021870-A.pdf",
+      "a": [
+        108.85
+      ],
+      "b": [
+        98.091
+      ],
+      "h": [
+        8609
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1070",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021877 - RevA.pdf",
+      "a": [
+        109.17
+      ],
+      "b": [
+        98.095
+      ],
+      "h": [
+        8925
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1071",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021884 - RevA.pdf",
+      "a": [
+        109.49
+      ],
+      "b": [
+        98.099
+      ],
+      "h": [
+        9241
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1072",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021891-A.pdf",
+      "a": [
+        109.81
+      ],
+      "b": [
+        98.216
+      ],
+      "h": [
+        9444
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1073",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021898 - RevA.pdf",
+      "a": [
+        110.13
+      ],
+      "b": [
+        98.436
+      ],
+      "h": [
+        9544
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1074",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021905-A.pdf",
+      "a": [
+        110.41
+      ],
+      "b": [
+        98.363
+      ],
+      "h": [
+        9897
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1075",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021912 - RevA.pdf",
+      "a": [
+        110.69
+      ],
+      "b": [
+        97.425
+      ],
+      "h": [
+        11115
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1076",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021919 - RevA.pdf",
+      "a": [
+        111.01
+      ],
+      "b": [
+        97.86
+      ],
+      "h": [
+        11000
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1077",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021926 - RevA.pdf",
+      "a": [
+        111.29
+      ],
+      "b": [
+        98.185
+      ],
+      "h": [
+        10955
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1078",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021933 - RevA.pdf",
+      "a": [
+        111.57
+      ],
+      "b": [
+        98.657
+      ],
+      "h": [
+        10763
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1079",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021940-A.pdf",
+      "a": [
+        111.89
+      ],
+      "b": [
+        99.128
+      ],
+      "h": [
+        10612
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1080",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021947-A.pdf",
+      "a": [
+        112.21
+      ],
+      "b": [
+        99.333
+      ],
+      "h": [
+        10727
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1081",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021954-A.pdf",
+      "a": [
+        112.53
+      ],
+      "b": [
+        99.916
+      ],
+      "h": [
+        10464
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1082",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021961 - RevA.pdf",
+      "a": [
+        112.85
+      ],
+      "b": [
+        100.138
+      ],
+      "h": [
+        10562
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1083",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021968 - RevA.pdf",
+      "a": [
+        113.17
+      ],
+      "b": [
+        100.854
+      ],
+      "h": [
+        10166
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1084",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021975 - RevA.pdf",
+      "a": [
+        113.49
+      ],
+      "b": [
+        100.387
+      ],
+      "h": [
+        10953
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1085",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021982 - RevA.pdf",
+      "a": [
+        113.81
+      ],
+      "b": [
+        100.736
+      ],
+      "h": [
+        10924
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1086",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021989 - RevA.pdf",
+      "a": [
+        114.13
+      ],
+      "b": [
+        101.603
+      ],
+      "h": [
+        10377
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1087",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021996-A.pdf",
+      "a": [
+        114.45
+      ],
+      "b": [
+        101.704
+      ],
+      "h": [
+        10596
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1089",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022010 - RevA.pdf",
+      "a": [
+        114.77
+      ],
+      "b": [
+        102.314
+      ],
+      "h": [
+        10306
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1090",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022017 - RevA.pdf",
+      "a": [
+        115.09
+      ],
+      "b": [
+        102.923
+      ],
+      "h": [
+        10017
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1091",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022024-A.pdf",
+      "a": [
+        114.793
+      ],
+      "b": [
+        102.923
+      ],
+      "h": [
+        8970
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1092",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022031-A.pdf",
+      "a": [
+        112.626
+      ],
+      "b": [
+        102.874
+      ],
+      "h": [
+        6852
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1093",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022038 - RevA.pdf",
+      "a": [
+        113.346
+      ],
+      "b": [
+        103.248
+      ],
+      "h": [
+        7198
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1094",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022045 - RevA.pdf",
+      "a": [
+        116.233
+      ],
+      "b": [
+        104.099
+      ],
+      "h": [
+        9234
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1095",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022052-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.403
+      ],
+      "h": [
+        10297
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1096",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022059-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.787
+      ],
+      "h": [
+        9913
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1097",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022066-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.616
+      ],
+      "h": [
+        10084
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1100",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022087-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.573
+      ],
+      "h": [
+        8977
+      ],
+      "depth": 3.3
+    },
+    {
+      "pier": "P-1101",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022095-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.332
+      ],
+      "h": [
+        10320
+      ],
+      "depth": 2.198
+    },
+    {
+      "pier": "P-1102",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022102-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.216
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1103",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022109-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.105
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1104",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022115-E.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.054
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1105",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022122-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.432
+      ],
+      "h": [
+        10268
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1106",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022129-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.771
+      ],
+      "h": [
+        9579
+      ],
+      "depth": 2.5
+    },
+    {
+      "pier": "P-1107",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022136-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        105.183
+      ],
+      "h": [
+        8167
+      ],
+      "depth": 3.5
+    },
+    {
+      "pier": "P-1108",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022144-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.959
+      ],
+      "h": [
+        9891
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1109",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022150-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.841
+      ],
+      "h": [
+        11859
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1109SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022157-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.337
+      ],
+      "h": [
+        11363
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1109NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022164-C.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.715
+      ],
+      "h": [
+        10985
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1110",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022171-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.631
+      ],
+      "h": [
+        11069
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1110SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022178-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.631
+      ],
+      "h": [
+        11069
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1110NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022185-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.631
+      ],
+      "h": [
+        11069
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1111",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022192-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.842
+      ],
+      "h": [
+        11858
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1111SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022199.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.842
+      ],
+      "h": [
+        11858
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1111NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022206-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.842
+      ],
+      "h": [
+        11858
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1112",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022213-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.999
+      ],
+      "h": [
+        11701
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1112SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022220.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.999
+      ],
+      "h": [
+        11701
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1112NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022227-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        102.999
+      ],
+      "h": [
+        11701
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1113",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022234-D.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1113SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022241-C.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1113NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022248-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1114",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022255-D.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1114SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022262.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1114NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022269-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1115",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022276-D.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.599
+      ],
+      "h": [
+        11101
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1115SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022283-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.599
+      ],
+      "h": [
+        11101
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1115NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022290-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.599
+      ],
+      "h": [
+        11101
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1116",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022297-C.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1116SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022304-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1116NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022311-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.2
+      ],
+      "h": [
+        11500
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1117",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022318-C.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.4
+      ],
+      "h": [
+        11300
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1117SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022325-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.4
+      ],
+      "h": [
+        11300
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1117NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022332-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.4
+      ],
+      "h": [
+        11300
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1118",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022339.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.646
+      ],
+      "h": [
+        11054
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1118SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022346-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.646
+      ],
+      "h": [
+        11054
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1118NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022353-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.646
+      ],
+      "h": [
+        11054
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1119",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022360.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.745
+      ],
+      "h": [
+        10955
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1119SB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022367-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.745
+      ],
+      "h": [
+        10955
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1119NB",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022374-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.745
+      ],
+      "h": [
+        10955
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1120",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022382-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.4
+      ],
+      "h": [
+        10450
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1121",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022389-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.425
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1122",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022395-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.099
+      ],
+      "h": [
+        10251
+      ],
+      "depth": 2.5
+    },
+    {
+      "pier": "P-1123",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022402-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.11
+      ],
+      "h": [
+        10590
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1124",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022409-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.521
+      ],
+      "h": [
+        10179
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1125",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022416-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.23
+      ],
+      "h": [
+        10470
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1126",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022423-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.602
+      ],
+      "h": [
+        10098
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1127",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022430-B.pdf",
+      "a": [
+        116.848
+      ],
+      "b": [
+        104.501
+      ],
+      "h": [
+        10197
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1128",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022437-B.pdf",
+      "a": [
+        116.7
+      ],
+      "b": [
+        104.735
+      ],
+      "h": [
+        9815
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1129",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022444-D.pdf",
+      "a": [
+        116.54
+      ],
+      "b": [
+        105.341
+      ],
+      "h": [
+        9049
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1130",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022451-B.pdf",
+      "a": [
+        115.78
+      ],
+      "b": [
+        104.214
+      ],
+      "h": [
+        8666
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1131",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022458-C.pdf",
+      "a": [
+        115.56
+      ],
+      "b": [
+        104.471
+      ],
+      "h": [
+        8189
+      ],
+      "depth": 2.9
+    },
+    {
+      "pier": "P-1132",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022465-C.pdf",
+      "a": [
+        116.02
+      ],
+      "b": [
+        105.437
+      ],
+      "h": [
+        8433
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1133",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022472-B.pdf",
+      "a": [
+        115.88
+      ],
+      "b": [
+        105.573
+      ],
+      "h": [
+        8157
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1134",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022479-C.pdf",
+      "a": [
+        115.74
+      ],
+      "b": [
+        105.9
+      ],
+      "h": [
+        7690
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1135",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022486-D.pdf",
+      "a": [
+        115.58
+      ],
+      "b": [
+        106.3
+      ],
+      "h": [
+        7130
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1136",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022493-C.pdf",
+      "a": [
+        115.42
+      ],
+      "b": [
+        106.8
+      ],
+      "h": [
+        6470
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1137",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022500-D.pdf",
+      "a": [
+        115.247
+      ],
+      "b": [
+        107.4
+      ],
+      "h": [
+        5697
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1138",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022507-B.pdf",
+      "a": [
+        114.86
+      ],
+      "b": [
+        107.599
+      ],
+      "h": [
+        5111
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1139",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022514-A.pdf",
+      "a": [],
+      "b": [
+        108.099
+      ],
+      "h": [
+        4211
+      ]
+    },
+    {
+      "pier": "P-1140",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022521-A.pdf",
+      "a": [
+        114.06
+      ],
+      "b": [
+        108.599
+      ],
+      "h": [
+        3311
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1141",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022528-B.pdf",
+      "a": [
+        113.66
+      ],
+      "b": [
+        109.078
+      ],
+      "h": [
+        2432
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-1142",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022535.pdf",
+      "a": [
+        113.26
+      ],
+      "b": [
+        109.5
+      ],
+      "h": [
+        1610
+      ],
+      "depth": 2.15
+    },
+    {
+      "pier": "P-976L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021060-B.pdf",
+      "a": [
+        88.559
+      ],
+      "b": [
+        76.226
+      ],
+      "h": [
+        9933
+      ],
+      "depth": 2.4
+    },
+    {
+      "pier": "P-976R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021060-B.pdf",
+      "a": [
+        88.559
+      ],
+      "b": [
+        76.226
+      ],
+      "h": [
+        9933
+      ],
+      "depth": 2.4
+    },
+    {
+      "pier": "P-977L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021067-C.pdf",
+      "a": [
+        88.838
+      ],
+      "b": [
+        75.518
+      ],
+      "h": [
+        10320
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-977R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-021067-C.pdf",
+      "a": [
+        88.838
+      ],
+      "b": [
+        75.518
+      ],
+      "h": [
+        10320
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1101L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022095-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.332
+      ],
+      "h": [
+        10320
+      ],
+      "depth": 2.198
+    },
+    {
+      "pier": "P-1101R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022095-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.332
+      ],
+      "h": [
+        10320
+      ],
+      "depth": 2.198
+    },
+    {
+      "pier": "P-1102L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022102-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.216
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1102R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022102-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.216
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1103L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022109-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.105
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1103R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022109-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.105
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1108L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022144-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.959
+      ],
+      "h": [
+        9891
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1108R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022144-A.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.959
+      ],
+      "h": [
+        9891
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1120L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022382-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.4
+      ],
+      "h": [
+        10450
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1120R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022382-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        103.4
+      ],
+      "h": [
+        10450
+      ],
+      "depth": 3
+    },
+    {
+      "pier": "P-1121L",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022389-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.425
+      ],
+      "h": []
+    },
+    {
+      "pier": "P-1121R",
+      "source": "NSCR-ITD-N03-ZWD-DWG-ST-022389-B.pdf",
+      "a": [
+        116.85
+      ],
+      "b": [
+        104.425
+      ],
+      "h": []
+    }
+  ]
+}
