@@ -9,6 +9,22 @@ window.BR115Surfaces=(()=>{
   {key:'bts',work:'BR115 Bottom of Top Slab',label:'Bottom of Top Slab',prefix:'S',file:'Bottom_of_Top_Slab',step:3,item:'8.2',page:26,formula:'CL: TOR - 0.650 - B; outer wing tips: TOR - 0.650 - 0.250',description:'Soffit of top slab: CL and outer wing tips at ±5.150 m. CL and wing-tip levels differ where B is not 250 mm.'},
   {key:'tts',work:'BR115 Top of Top Slab',label:'Top of Top Slab',prefix:'T',file:'Top_of_Top_Slab',step:3,item:'8.2',page:26,formula:'TOR - 0.650',description:'Finished deck surface: CL and outer edges at ±5.150 m.'}
  ];
+ // Final Precamber row, supplied 2026-12-4-PHB-Dwg-Draft-forPierTable-4.pdf.
+ // Apply once to our Skeleton design RL; final values already include form deflection.
+ const precamberSource='2026-12-4-PHB-Dwg-Draft-forPierTable-4.pdf / FINAL PRECAMBER (mm), DRAFT';
+ const finalPrecamber=Object.freeze({P2S:13,P2N:16,P3S:14,P3N:16,
+  '70S8':-5,'70S7':-5,'70S6':-4,'70S5':-2,'70S4':0,'70S3':3,'70S2':6,'70S1':8,
+  '70N1':13,'70N2':13,'70N3':12,'70N4':12,'70N5':11,'70N6':10,'70N7':10,'70N8':9,
+  '71S8':-7,'71S7':-6,'71S6':-5,'71S5':-3,'71S4':0,'71S3':3,'71S2':6,'71S1':9,
+  '71N1':13,'71N2':13,'71N3':12,'71N4':12,'71N5':11,'71N6':11,'71N7':11,'71N8':12});
+ function precamber(section){
+  if(Object.hasOwn(finalPrecamber,section.name))return {mm:finalPrecamber[section.name],interpolated:false};
+  // Only verified pier-table bounds; do not extrapolate to unconfirmed end joints.
+  for(const [ch,left,centre,right] of [[77790,13,14,16],[77880,14,15,16]]){
+   if(Number.isFinite(section.ch)&&Math.abs(section.ch-ch)<=5){const x=section.ch-ch;return {mm:x<0?centre+(centre-left)*x/5:centre+(right-centre)*x/5,interpolated:x!==0};}
+  }
+  return null;
+ }
  const aliases={'BR115 Bottom Slab':'bbs','BR115 Top of Slab':'tts'};
  let wallTargets={};try{wallTargets=JSON.parse(localStorage.getItem('br115-step2-targets')||'{}');}catch(_){}
  const definition=work=>definitions.find(d=>d.work===work||d.key===aliases[work]);
@@ -48,7 +64,10 @@ window.BR115Surfaces=(()=>{
   }
   let warning=['bbs','tbs'].includes(mode.key)?section.warning:'';
   if(mode.key==='tbs'&&/^P2[SN]$/.test(section.name))warning+=(warning?' ':'')+'D: 120002-C schedule = 911 mm; 120006-C Half Section B shows 912 mm. Retain the schedule pending clarification.';
-  return {...section,points,pending,warning};
+  const correction=precamber(section);
+  points=points.map(p=>{const designZ=p.z,known=Number.isFinite(designZ)&&correction;return {...p,designZ,precamberMm:correction?.mm??null,z:known?designZ+correction.mm/1000:null,visualZ:Number.isFinite(p.visualZ)&&correction?p.visualZ+correction.mm/1000:p.visualZ,levelStatus:known?'Skeleton design + Final Precamber'+(correction.interpolated?' (linear interpolation)':''):(p.levelStatus||'')+'; target pending',source:(p.source||'120002-C')+'; '+precamberSource};});
+  if(!correction)pending+=(pending?' ':'')+'Final Precamber mapping / CH is not confirmed; compensated RL withheld.';
+  return {...section,points,pending,warning,precamberMm:correction?.mm??null,precamberInterpolated:correction?.interpolated??false};
  }
- return{definitions,definition,current,isPierTable,methodInfo,build,wallTarget,setWallTarget};
+ return{definitions,definition,current,isPierTable,methodInfo,build,wallTarget,setWallTarget,precamber,precamberSource,finalPrecamber};
 })();

@@ -49,7 +49,7 @@ window.BR115Bottom = (() => {
     panel.innerHTML='<b>BR115 — '+mode().label+'</b><div id="br115-details"></div>';
     const details=document.getElementById('br115-details');
     const rows=active?.sections||[];
-    details.textContent='Selected joints: '+(active?.name||'None')+' | '+mode().label+' | '+mode().description+' | '+mode().formula+' | Camber pending. '+rows.map(s=>s.name+': '+(s.pending||'nominal design geometry')).join('; ');
+    details.textContent='Selected joints: '+(active?.name||'None')+' | '+mode().label+' | '+mode().description+' | '+mode().formula+' | Target = Skeleton design + Final Precamber. '+rows.map(s=>s.name+': '+(s.pending||'nominal design geometry')).join('; ');
     renderSurfaceNotes(pier,rows);
 
   }
@@ -57,7 +57,9 @@ window.BR115Bottom = (() => {
   function renderSurfaceNotes(pier,rows){
     let panel=document.getElementById('br115-surface-notes');
     if(!panel){panel=document.createElement('section');panel.id='br115-surface-notes';panel.style.cssText='padding:7px 10px;border:1px solid #bacbd5;font:11px/1.4 Arial';document.getElementById('survey-table').before(panel);}
-    panel.hidden=['bbs','tts'].includes(mode().key)&&!rows.some(s=>s.pending);panel.replaceChildren();const brief=document.createElement('div');brief.textContent=mode().description;panel.append(brief);
+    panel.hidden=false;panel.replaceChildren();const brief=document.createElement('div');brief.textContent=mode().description;panel.append(brief);
+    const compensation=document.createElement('div');compensation.textContent='Target RL = Skeleton Design RL + Final Precamber / 1000. '+BR115Surfaces.precamberSource+'. Form deflection is already included; do not add it again. '+rows.map(s=>s.name+': '+(s.precamberMm===null?'pending':(s.precamberMm>=0?'+':'')+Number(s.precamberMm.toFixed(3))+' mm'+(s.precamberInterpolated?' (linear interpolation)':''))).join('; ');panel.append(compensation);
+    const audit=document.createElement('div');audit.textContent=rows.flatMap(s=>s.points.map(p=>p.label+': Design '+(Number.isFinite(p.designZ)?p.designZ.toFixed(4):'pending')+' → Target '+(Number.isFinite(p.z)?p.z.toFixed(4):'pending'))).join(' | ');panel.append(audit);
     const pending=rows.filter(s=>s.pending);if(pending.length){const note=document.createElement('div');note.style.color='#8b5400';note.textContent=pending.map(s=>s.name+': '+s.pending).join(' ');panel.append(note);}
     const warnings=rows.filter(s=>s.warning);if(warnings.length){const warning=document.createElement('div');warning.style.color='#8b5400';warning.textContent=warnings.map(s=>s.name+': '+s.warning).join(' ');panel.append(warning);panel.hidden=false;}
     if(mode().key!=='web')return;
@@ -86,7 +88,7 @@ window.BR115Bottom = (() => {
     if(measured.length)document.getElementById('sum-dev').textContent=(Math.max(...measured)*1000).toFixed(1)+' mm';
     document.getElementById('sum-count').textContent=measured.length;
     const status=document.getElementById('sum-status');status.textContent='NOT ASSESSED';status.className='sum-value';
-    document.getElementById('sum-fail-count').textContent='Approved stage target / camber pending';
+    document.getElementById('sum-fail-count').textContent='Final Precamber applied; acceptance not assessed';
   }
   function draw(pier){
     const canvas=document.getElementById('pile-canvas'),ctx=canvas.getContext('2d');
@@ -120,7 +122,7 @@ window.BR115Bottom = (() => {
     const roles=[...new Set(pts.map(p=>p.role||p.label.split('-').at(-1)))];
     roles.forEach(role=>{const points=secs.map(s=>s.points.find(p=>(p.role||p.label.split('-').at(-1))===role)).filter(Boolean);ctx.beginPath();points.forEach((p,i)=>{const[x,y]=xy(p);i?ctx.lineTo(x,y):ctx.moveTo(x,y);});ctx.strokeStyle=color(points[0]);ctx.lineWidth=1;ctx.stroke();});
     pts.forEach(p=>{const[x,y]=xy(p);ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fillStyle=color(p);ctx.fill();ctx.save();ctx.translate(x,y+(p.os<0?-15:22));ctx.rotate(-.65);ctx.font='bold 18px Arial';ctx.fillText(p.label,0,0);ctx.restore();});
-    ctx.fillStyle='#24485f';ctx.font='20px Arial';ctx.fillText('Increasing chainage →  L = left / C = CL / R = right · '+mode().label,30,65);ctx.fillText('Nominal design geometry; RL excludes camber. Pending levels are withheld.',30,345);
+    ctx.fillStyle='#24485f';ctx.font='20px Arial';ctx.fillText('Increasing chainage →  L = left / C = CL / R = right · '+mode().label,30,65);ctx.fillText('Skeleton design + Final Precamber. Pending target levels are withheld.',30,345);
   }
 
   function formatChainage(value){
