@@ -33,6 +33,15 @@ app.whenReady().then(async()=>{const w=new BrowserWindow({show:false,width:1500,
   const exported=await w.webContents.executeJavaScript(`(async()=>{let blob;const old=URL.createObjectURL,click=HTMLAnchorElement.prototype.click;URL.createObjectURL=b=>{blob=b;return 'blob:qa'};HTMLAnchorElement.prototype.click=function(){};try{exportDesign('csv');return await blob.text()}finally{URL.createObjectURL=old;HTMLAnchorElement.prototype.click=click}})()`);
   const csvRows=exported.split('\n');assert.equal(csvRows.length,8);
   csvRows.forEach((line,i)=>{const q=line.split(','),p=data.points[i];assert.equal(q[0],p.label);assert.equal(q[1],(data.pier.e-p.ch*Math.cos(a)+p.os*Math.sin(a)).toFixed(3));assert.equal(q[2],(data.pier.n+p.ch*Math.sin(a)+p.os*Math.cos(a)).toFixed(3));assert.equal(q[3],p.z.toFixed(3));});
+  assert.equal(await w.webContents.executeJavaScript(`!document.getElementById('s4-axes').hidden`),id==='P-1092');
+  if(id==='P-1092'){
+   const axes=data.points.slice(4);
+   assert.deepEqual(axes.map(p=>[p.label,p.ch,p.os]),[['PBR1',.74,2],['PBR2',0,1.26],['PBR3',-.74,2],['PBR4',0,2.74]]);
+   assert.ok(axes.every(p=>p.pointPosition==='upperBoltAxis'&&p.source==='066055-B'&&Math.abs(Math.hypot(p.ch,p.os-2)-.740)<1e-10));
+   fs.writeFileSync('/tmp/P1092-S4-axes.csv',csvRows.slice(4).join('\n'));
+   const plan=await w.webContents.executeJavaScript(`setCanvasViewMode('2d');document.getElementById('pile-canvas').toDataURL()`);
+   fs.writeFileSync('/tmp/P1092-axes.png',Buffer.from(plan.split(',')[1],'base64'));
+  }
   await w.webContents.executeJavaScript(`setCanvasViewMode('3d');void 0;`);
   for(let tries=0;tries<50;tries++){if(await w.webContents.executeJavaScript(`document.getElementById('pile-canvas').dataset.modelSource==='Blender'`))break;await new Promise(r=>setTimeout(r,100));}
   assert.equal(await w.webContents.executeJavaScript(`document.getElementById('pile-canvas').dataset.modelSource`),'Blender');

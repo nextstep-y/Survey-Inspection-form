@@ -31,7 +31,7 @@ verified, so no default tolerance is declared.
 The 3D view uses four real Blender scenes under assets/models/pot-blender.
 White-background renders are under assets/pot-blender. Source-controlled top
 external review solids are shown: bottom plate, pot housing and top plate.
-S4 uses a circular top with four mounting lugs instead of an empty wire square.
+P-1092 S4 uses four target rings at upper bolt axes.
 Outline extents, centers, total assembly height and survey markers are controlled.
 Undimensioned housing diameters, component-thickness splits and lug widths are
 explicitly schematic visual proportions, not fabrication dimensions or new
@@ -86,11 +86,10 @@ pages 6 (S1 / 066052), 8 (S3 / 066054), 9 (S4 / 066055), 10 (S5 / 066056).
 
 S1: 0.630 x 1.025, height 0.147.
 S3: 0.595 x 0.815, height 0.143.
-S4: 1.480 x 1.480 overall top outline, height 0.245.
+S4: 1.480 m upper bolt pitch on both axes, height 0.245.
 S5: 1.865 x 1.250, height 0.269. The long axis is TRANSVERSE (OS),
 unlike S2's longitudinal plate. Never reuse the unrotated page axes.
-S4 has a shaped top outline; the four points represent its overall axis-edge
-midpoints, not an assertion that the actual plate has a rectangular perimeter.
+S4 points locate upper bolt axes. The outer lug edges are undimensioned.
 QA also runs scripts/check-pot-blender-scenes.py in Blender to verify all five
 saved scenes (four Piers plus P-1092 live Island variant): solid components,
 eight source markers, total height and separate 50 mm grout solids.
@@ -100,3 +99,11 @@ Transition Pot Bearings sit on the low row: increasing side of P-1091,
 decreasing side of P-1094. Do not apply the opposite high plinth rise 0.750.
 The plan view is centered on the bearing row for legibility; the actual
 CH offset is printed and preserved in table/CSV calculations.
+
+### P-1092 S4 upper bolt axes
+ST-066055 Rev B shows 1480 mm between opposing upper axes and 1480/2
+from centre. At CH 0, OS +2 m use PBR1 +CH, PBR2 −OS, PBR3 −CH,
+PBR4 +OS at radius 740 mm. Use the centre of the visible upper anchor
+for horizontal checks. RL is the top plate elevation, excluding the anchor
+projection. The diagonal 1047 mm spacing belongs to the lower assembly.
+The S4-L panel is retired. No undimensioned edge offsets are used.

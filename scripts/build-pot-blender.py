@@ -58,7 +58,15 @@ for id,g in source.items():
    bpy.ops.mesh.primitive_cylinder_add(vertices=80,radius=radius,depth=z1-z0,location=(x,y,(z0+z1)/2));o=bpy.context.object;o.name=name;o.data.materials.append(material);o['scope']='External review solid; internal thickness proportions schematic';return o
   cylinder(p['bearing']+' bottom plate',diameter/2,bottom,bottom+plate,steel)
   cylinder(p['bearing']+' pot housing',diameter*.46,bottom+plate,z-topplate,mat('Pot housing',(.13,.24,.31)))
-  if p['bearing']=='S4':
+  if p.get('pointPosition')=='upperBoltAxis':
+   # Do not infer lug edges. Draw target rings at the dimensioned upper axes.
+   cylinder('S4 circular body schematic',diameter/2,z-topplate,z,steel)
+   for point in ps:
+    bx,by=point['os'],point['ch']
+    assert abs(math.hypot(bx-x,by-y)-.740)<1e-8
+    line('Axis guide '+point['label'],[(x,y,z+.004),(bx,by,z+.004)],gold,.009)
+    line('Upper bolt axis '+point['label'],[(bx+.065*math.cos(i*math.pi/16),by+.065*math.sin(i*math.pi/16),z+.004) for i in range(33)],ink,.012)
+  elif p['bearing']=='S4':
    # Fixed bearing: circular top with four mounting lugs, not a wire square.
    radius=min(p['width'],p['length'])*.425
    cylinder('S4 circular top',radius,z-topplate,z,steel)

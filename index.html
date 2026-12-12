@@ -1567,6 +1567,11 @@ body.br115-work .pier-combo { min-width:0 !important; }
   </div>
 </div>
 
+<div hidden id="s4-axes" style="background:#eef6fb;color:#153c59;padding:8px 12px;font:13px/1.5 Arial">
+  <b>P-1092 · S4 upper bolt axes · ST-066055 Rev B</b> &nbsp; 1,480 mm centre to centre · 740 mm radius<br>
+  PBR1 +CH &nbsp; / &nbsp; PBR2 −OS &nbsp; / &nbsp; PBR3 −CH &nbsp; / &nbsp; PBR4 +OS.
+  Check E/N at each upper bolt axis. Check RL on the top plate only. Exclude lug edges and lower dowels.
+</div>
 <!-- ─────────── SURVEY MEASUREMENT TABLE ─────────── -->
 <div class="survey-card" id="survey-card" style="display:none;">
   <div class="card-header" style="justify-content:space-between;">
@@ -1823,7 +1828,7 @@ body.br115-work .pier-combo { min-width:0 !important; }
 <script src="assets/elastomeric-blender-manifest.js?v=20261027-special-levels"></script>
 <script src="assets/structural-blender-manifest.js?v=20261030-head-labels"></script>
 <script src="assets/dowel-blender-manifest.js?v=20261030-point-identities"></script>
-<script src="assets/pot-blender-manifest.js?v=20261120-pot-s5-corners"></script>
+<script src="assets/pot-blender-manifest.js?v=20261212-pot-s4-axes"></script>
 <script src="assets/pilecap-drawing-register.js?v=20261103"></script>
 <script src="assets/head-drawing-pages.js?v=20261104"></script>
 <script src="assets/column-drawing-pages.js?v=20261104"></script>
@@ -2702,6 +2707,7 @@ function getPotBearingPoints(pier) {
     S1:{width:.630,length:1.025,height:.147,source:'066052-B'},
     S2:{width:1.250,length:1.675,height:.269,source:'066053-B'},
     S3:{width:.595,length:.815,height:.143,source:'066054-B'},
+    // ST-066055-B: upper bolt spacing on both axes, independent of the lug outline.
     S4:{width:1.480,length:1.480,height:.245,source:'066055-B'},
     // 066056-B enlarged dimension: outer 1565/2, bolt 1365/2.
     // Latest user instruction supersedes the plan override: LONGITUDINAL=CH,
@@ -2716,7 +2722,7 @@ function getPotBearingPoints(pier) {
     const corners=pier.id==='P-1092'&&b.type==='S5';
     const offsets=corners?[[b.length/2,-b.width/2],[-b.length/2,-b.width/2],[-b.length/2,b.width/2],[b.length/2,b.width/2]]:[[b.length/2,0],[0,-b.width/2],[-b.length/2,0],[0,b.width/2]];
     return offsets.map(([ch,delta],i)=>({
-    ...(corners?{pointPosition:'corner'}:{}),
+    ...(corners?{pointPosition:'corner'}:pier.id==='P-1092'&&b.type==='S4'?{pointPosition:'upperBoltAxis'}:{}),
     label:b.prefix+(i+1),ch:layout.ch+ch,os:b.os+delta,z:getTopOfColumnElevation(pier)+(b.stack.plinth+b.stack.bottomGrout+b.stack.bearing)/1000,
     bearing:b.type,source:b.source,width:b.width,length:b.length,centerOS:b.os,centerCH:layout.ch,
     plinthRise:b.stack.plinth/1000,bottomGrout:b.stack.bottomGrout/1000,assemblyHeight:b.stack.bearing/1000,topGrout:b.stack.topGrout/1000,stackSource:'RL A BC!G'+b.stack.row+':K'+b.stack.row
@@ -2737,7 +2743,7 @@ function drawPotBearingBlender(ctx,W,H,pier,points){
   const record=Object.entries(window.POT_BLENDER_MANIFEST||{}).find(([key,r])=>(key===pier.id||key.startsWith(pier.id+'-'))&&JSON.stringify(r.points)===JSON.stringify(points)&&JSON.stringify(r.context)===context)?.[1];
   if(!record)return false;
   let img=potBlenderImages[record.image];
-  if(!img){img=new Image();potBlenderImages[record.image]=img;img.onload=()=>{if(currentPier)drawPileArray(currentPier)};img.src=record.image+'?v=20261120-pot-s5-corners';}
+  if(!img){img=new Image();potBlenderImages[record.image]=img;img.onload=()=>{if(currentPier)drawPileArray(currentPier)};img.src=record.image+'?v=20261212-pot-s4-axes';}
   if(!img.complete||!img.naturalWidth)return false;
   ctx.fillStyle='#fff';ctx.fillRect(0,0,W,H);
   const height=W*img.naturalHeight/img.naturalWidth;
@@ -2753,7 +2759,7 @@ function drawPotBearingBlender(ctx,W,H,pier,points){
     ctx.font='bold 21px monospace';ctx.fillText(p.z.toFixed(3),a.x*W,offset+a.y*height+16);
   }
   ctx.textAlign='center';ctx.font='14px Arial';ctx.fillStyle='#334';
-  ctx.fillText('External review model | internal thickness proportions schematic | Bottom Grout 50 mm',W/2,H-12);
+  ctx.fillText(pier.id==='P-1092'?'PBR1–4: upper bolt axes | RL on top plate only | S4 lug edges omitted':'External review model | internal thickness proportions schematic | Bottom Grout 50 mm',W/2,H-12);
   return true;
 }
 function drawPotBearingPlan(ctx,W,H,pier,points){
@@ -2767,12 +2773,24 @@ function drawPotBearingPlan(ctx,W,H,pier,points){
     const group=points.filter(p=>p.label.startsWith(prefix)),b=group[0],cx=W/2+b.centerOS*scale;
     const centerY=cy; // Frame follows the bearing row; coordinates retain its true CH offset.
     ctx.fillStyle='#e8edf1';ctx.strokeStyle='#163a57';ctx.lineWidth=2;
+    const bolt=b.pointPosition==='upperBoltAxis';
+    if(bolt){
+      const r=b.width*scale/2;
+      ctx.save();ctx.translate(cx,cy);ctx.setLineDash([5,5]);ctx.lineWidth=1.5;
+      ctx.beginPath();ctx.arc(0,0,r,0,Math.PI*2);ctx.stroke();
+      ctx.beginPath();ctx.moveTo(-r,0);ctx.lineTo(r,0);ctx.moveTo(0,-r);ctx.lineTo(0,r);ctx.stroke();
+      ctx.fillStyle='#fff';ctx.fillRect(-39,-30,78,60);
+      ctx.fillStyle='#163a57';ctx.font='14px Arial';ctx.fillText('R 740 mm',0,17);
+      ctx.restore();
+    }else{
     ctx.fillRect(cx-b.width*scale/2,cy-b.length*scale/2,b.width*scale,b.length*scale);
     ctx.strokeRect(cx-b.width*scale/2,cy-b.length*scale/2,b.width*scale,b.length*scale);
+    }
     ctx.fillStyle='#163a57';ctx.font='bold 18px Arial';ctx.fillText(b.bearing,cx,cy-10);
-    ctx.font='15px Arial';ctx.fillText((b.width*1000)+' × '+(b.length*1000)+' mm',cx,cy+b.length*scale/2+53);
+    ctx.font='15px Arial';ctx.fillText(pier.id==='P-1092'&&b.bearing==='S4'?'1480 mm bolt centres':(b.width*1000)+' × '+(b.length*1000)+' mm',cx,cy+b.length*scale/2+53);
     for(const p of group){const x=W/2+p.os*scale,y=centerY-(p.ch-b.centerCH)*scale;
-      ctx.beginPath();ctx.arc(x,y,5,0,Math.PI*2);ctx.fillStyle='#b33122';ctx.fill();
+      if(bolt){ctx.beginPath();ctx.arc(x,y,9,0,Math.PI*2);ctx.fillStyle='#fff';ctx.fill();ctx.stroke();}
+      ctx.beginPath();ctx.arc(x,y,bolt?3:5,0,Math.PI*2);ctx.fillStyle='#b33122';ctx.fill();
       const i=Number(p.label.slice(-1));ctx.textAlign=i===2?'right':i===4?'left':'center';
       const corner=p.pointPosition==='corner';
       ctx.textAlign=corner?(p.os<b.centerOS?'right':'left'):ctx.textAlign;
@@ -2780,7 +2798,7 @@ function drawPotBearingPlan(ctx,W,H,pier,points){
     }
     ctx.textAlign='center';ctx.font='16px Arial';ctx.fillText('Top Pot '+b.z.toFixed(3)+' m',cx,H-36);
   }
-  ctx.font='14px Arial';ctx.fillText('Bearing center CH '+points[0].centerCH.toFixed(3)+' m | '+(points.some(p=>p.pointPosition==='corner')?'S5: 1 upper-left → 2 lower-left → 3 lower-right → 4 upper-right; S4: side midpoints':'1 top → 2 left → 3 bottom → 4 right (CCW)'),W/2,H-10);
+  ctx.font='14px Arial';ctx.fillText('Bearing center CH '+points[0].centerCH.toFixed(3)+' m | '+(points.some(p=>p.pointPosition==='corner')?'S5: 1 upper-left → 2 lower-left → 3 lower-right → 4 upper-right; S4: bolt centres':'1 top → 2 left → 3 bottom → 4 right (CCW)'),W/2,H-10);
 }
 
 function getPierHeadPointDesign(pier, point) {
@@ -8619,6 +8637,7 @@ function sortColumnFormPointRows(tbody, work) {
   rows.forEach(row => tbody.appendChild(row));
 }
 function renderSurveyTable(pier) {
+  document.getElementById('s4-axes').hidden=pier?.id!=='P-1092'||document.getElementById('element').value!=='Pot Bearing';
   document.body.classList.toggle('br115-work', BR115Bottom.isWork(document.getElementById('element').value));
   BR115Bottom.prepare(pier);
   BR115Drawings.render();
