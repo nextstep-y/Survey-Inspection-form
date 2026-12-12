@@ -1826,7 +1826,7 @@ body.br115-work .pier-combo { min-width:0 !important; }
 <script src="assets/structural-blender-geometry.js?v=20261030-point-identities"></script>
 <script src="assets/elastomeric-blender-geometry.js?v=20261026-confirmed-levels"></script>
 <script src="assets/elastomeric-blender-manifest.js?v=20261027-special-levels"></script>
-<script src="assets/structural-blender-manifest.js?v=20261030-head-labels"></script>
+<script src="assets/structural-blender-manifest.js?v=20261212-p1012-revc"></script>
 <script src="assets/dowel-blender-manifest.js?v=20261030-point-identities"></script>
 <script src="assets/pot-blender-manifest.js?v=20261212-pot-s4-axes"></script>
 <script src="assets/pilecap-drawing-register.js?v=20261103"></script>
@@ -1891,10 +1891,36 @@ function _blindingArrayKey(p) {
   return p.bcPiles || p.capReinf || p.piles;
 }
 
+// 021470-C, attached DRC 000433 Rev.C, NONO 15-Oct-2026.
+// CH follows the plan's Increasing Chainage arrow (to the right).
+const P1012_REVC={drawing:'NSCR-ITD-N03-ZWD-DWG-ST-021470',rev:'C',
+  e:456071.900,n:1674593.204,deg:65,min:30,sec:50,sta:'74755',
+  topPier:98.147,topCap:88.821,cutoff:86.396,founding:72.896,pileLength:13.500};
+// Direct coordinates from the two setting-out tables of ST-021470-C.
+// Preserve printed millimetres instead of rounding the WCB transformation twice.
+const P1012_EN={
+  P1:[456071.718,1674588.176],P2:[456069.852,1674592.271],P3:[456067.987,1674596.367],
+  P4:[456075.813,1674590.041],P5:[456073.948,1674594.137],P6:[456072.083,1674598.232],
+  A:[456071.048,1674586.388],B:[456066.199,1674597.036],C:[456072.752,1674600.020],D:[456077.601,1674589.372]
+};
+function p1012SettingOut(pier,work,label){
+  if(pier.id!=='P-1012'||!['Bored Pile','Pile Deviate','Pile cap','Blinding Concrete'].includes(work))return null;
+  return P1012_EN[label]??null;
+}
+function p1012RevCRows(){
+  const piles=[[-4.5,-2.25],[0,-2.25],[4.5,-2.25],[-4.5,2.25],[0,2.25],[4.5,2.25]]
+    .map(([ch,os],i)=>({feature:'Pile center',label:'P'+(i+1),ch,os}));
+  const corners=[['A',-5.85,-3.6],['B',5.85,-3.6],['C',5.85,3.6],['D',-5.85,3.6]]
+    .map(([label,ch,os])=>({feature:'Pile cap corner',label,ch,os}));
+  const column=_columnPointsFromDimension('3 X 2').map(p=>({...p,feature:/^A/.test(p.label)?'Column midpoint':'Column vertex'}));
+  return [...piles,...corners,...column];
+}
+
 function _excelChOsRows(pier) {
   const overrides = window.PILECAP_CH_OS_OVERRIDES || {};
   const id = String(pier?.id || '').trim();
   if (!id) return null;
+  if(id==='P-1012')return p1012RevCRows();
   const exact = overrides[id];
   if (exact) return exact;
   if (/[LR]$/i.test(id)) return null;
@@ -2417,7 +2443,8 @@ function getColumnShaftTopElevation(pier) {
 const WORK_ELEV = {
   'Bored Pile': p => p.cutoff,
   'Pile Deviate': p => p.cutoff,
-  'Blinding Concrete': p => p.topCap,
+  // Rev.C does not dimension bottom-of-cap / top-of-blinding elevation.
+  'Blinding Concrete': p => p.id==='P-1012'?null:p.topCap,
   'Pile cap': p => p.topCap,
   'Pier Column (1st-Lift)': p => getColumnShaftTopElevation(p),
   'Pier Column (2nd Lift)': p => getColumnShaftTopElevation(p),
@@ -2589,6 +2616,7 @@ const PIER_HEAD_SCHEDULE_LEVEL_OVERRIDES = {
   "P-890": {"topPier":62.540,"sourcePierHeadSchedule":"NSCR-ITD-N03-ZWD-DWG-ST-023156-A"},
   "P-992": {"topPier": 89.905, "sourcePierHeadSchedule": "NSCR-ITD-N03-ZWD-DWG-ST-023240-D"}
 };
+Object.assign(PIERS_RAW['P-1012'],P1012_REVC,{dwg:P1012_REVC.drawing,rev:'C',colDim:'3 X 2',piles:'6 - 1500 DIA',capReinf:'TYPE B',sourceUpdate:'021470-C / DRC-000433-C, NONO 15-Oct-2026'});
 for (const [pierId, correction] of Object.entries(PIER_HEAD_SCHEDULE_LEVEL_OVERRIDES)) {
   if (PIERS_RAW[pierId]) Object.assign(PIERS_RAW[pierId], correction);
 }
@@ -4540,7 +4568,7 @@ function applyReferenceRecords(records) {
   for (const [pierId, record] of Object.entries(records || {})) {
     if (!PIERS_RAW[pierId] || !record) continue;
     const topPier = record.topPier === null || record.topPier === '' ? NaN : Number(record.topPier);
-    if (Number.isFinite(topPier)) PIERS_RAW[pierId].topPier = CONFIRMED_TOP_PIER_LEVELS[pierId] ?? topPier;
+    if (Number.isFinite(topPier)) PIERS_RAW[pierId].topPier = pierId==='P-1012'?P1012_REVC.topPier:(CONFIRMED_TOP_PIER_LEVELS[pierId] ?? topPier);
     const tMap = {};
     for (let t = 1; t <= 24; t++) {
       const rawValue = record.t?.[`T${t}`];
@@ -4829,6 +4857,11 @@ function _getDesignWorkDrawingReferences(pier,work){
   if(pier&&['Pile cap','Bored Pile','Pile Deviate'].includes(work)&&!isClarkStationElement(pier)&&!isSubstationPier(pier)){
     const refs=(window.PilecapDrawingPrint?.recordsFor(pier.id)||[]).map(r=>({...r,roles:['Pile / Pile Cap concrete and setting out'],source:'Pile Cap Drawing list.csv, row '+r.sourceRow}));
     return {work,refs,status:refs.length?'REFERENCE FOUND':'NOT VERIFIED',text:refs.length?refs.map(r=>r.dwg+' / Rev.'+r.rev).join('; '):'Drawing not verified in Pile Cap register'};
+  }
+  if(pier?.id==='P-1012'&&['Bored Pile','Pile Deviate','Blinding Concrete','Pile cap'].includes(work)){
+    const role=work==='Blinding Concrete'?'Cap footprint; blinding level unconfirmed':'Pile / Pile Cap concrete and setting out';
+    const refs=[{dwg:P1012_REVC.drawing,rev:'C',roles:[role],source:'Attached 021470-C, NONO 15-Oct-2026'}];
+    return {work,refs,status:'REFERENCE FOUND',text:P1012_REVC.drawing+' / Rev.C'};
   }
   if(!pier||!['Pier Head','Bearing Plinths','Pot Bearing'].includes(work))return null;
   const refs=[],id=String(pier.id||'').trim(),base=id.replace(/[LR]$/,'');
@@ -8745,9 +8778,12 @@ function renderSurveyTable(pier) {
   // Distinguish a checked plan footprint from legacy values awaiting evidence.
   let auditNote=document.getElementById('bearing-footprint-audit');
   if(!auditNote){auditNote=document.createElement('div');auditNote.id='bearing-footprint-audit';auditNote.style.cssText='font:11px Arial;padding:3px 8px;border:1px solid #bf9b42;background:#fff8df;color:#633e00';document.getElementById('survey-table')?.before(auditNote);}
-  const auditVisible=['Bearing Plinths','Elastomeric'].includes(work)&&!isClarkStationElement(pier)&&!isSubstationPier(pier);
+  const p1012Notice=pier.id==='P-1012'&&['Bored Pile','Pile Deviate','Pile cap','Blinding Concrete'].includes(work);
+  const auditVisible=(['Bearing Plinths','Elastomeric'].includes(work)||p1012Notice)&&!isClarkStationElement(pier)&&!isSubstationPier(pier);
   auditNote.style.display=auditVisible?'block':'none';
-  if(auditVisible){
+  if(p1012Notice){
+    auditNote.textContent=work==='Blinding Concrete'?'021470 Rev.C: Pile Cap footprint reference only. BLINDING ELEVATION NOT VERIFIED - RL B 88.821 is Top of Pile Cap, not Top of Blinding. Bottom-of-cap level required.':'P-1012: 021470 Rev.C (NONO 15-Oct-2026) - pile/cap setting-out and schedule updated. Pier Head / Bearing details unchanged; this revision does not certify upper-work geometry.';
+  }else if(auditVisible){
     const checked=getDrawingPlinthControl(pier),prior=BR114_DRAWING_CONTROLS[pier.id]||['P-1091','P-1094'].includes(pier.id);
     const confirmed=pts.length&&pts.every(p=>getConfirmedPlinthRise(pier,p.label)!==null);
     const base=String(pier.id).trim().replace(/[LR]$/,'');
@@ -8817,10 +8853,11 @@ function renderSurveyTable(pier) {
   pts.forEach((p, i) => {
     // Design coordinates
     const headDesign = (_isPierHead || BR115Bottom.isWork(work)) ? p : null;
-    const dN = headDesign ? headDesign.n : isClarkStationElement(pier) && Number.isFinite(p.n)
+    const printedEN=p1012SettingOut(pier,work,p.label);
+    const dN = printedEN ? printedEN[1] : headDesign ? headDesign.n : isClarkStationElement(pier) && Number.isFinite(p.n)
       ? p.n
       : p.ch * Math.sin(wcbRad) + p.os * Math.cos(wcbRad) + pier.n;
-    const dE = headDesign ? headDesign.e : isClarkStationElement(pier) && Number.isFinite(p.e)
+    const dE = printedEN ? printedEN[0] : headDesign ? headDesign.e : isClarkStationElement(pier) && Number.isFinite(p.e)
       ? p.e
       : -p.ch * Math.cos(wcbRad) + p.os * Math.sin(wcbRad) + pier.e;
     const ptElev = headDesign ? headDesign.z : getPointElev(p.label);
@@ -9204,11 +9241,12 @@ function exportDesign(fmt) {
     const dN = exactClark ? 0 : ch * Math.sin(wcbRad) + os * Math.cos(wcbRad);
     const dE = exactClark ? 0 : -ch * Math.cos(wcbRad) + os * Math.sin(wcbRad);
     const headDesign = (_isPierHeadExp || BR115Bottom.isWork(work)) ? p : null;
-    const N = (headDesign ? headDesign.n : exactClark ? p.n : pier.n + dN).toFixed(3);
-    const E = (headDesign ? headDesign.e : exactClark ? p.e : pier.e + dE).toFixed(3);
+    const printedEN=p1012SettingOut(pier,work,p.label);
+    const N = (printedEN ? printedEN[1] : headDesign ? headDesign.n : exactClark ? p.n : pier.n + dN).toFixed(3);
+    const E = (printedEN ? printedEN[0] : headDesign ? headDesign.e : exactClark ? p.e : pier.e + dE).toFixed(3);
     const pointWorkElev = getWorkPointElev(pier, work, p.label);
     const ptElevExp = headDesign ? headDesign.z : isClarkStationElement(pier) && Number.isFinite(p.z) ? p.z : (pointWorkElev != null ? pointWorkElev : elevDesignGlobal);
-    const Z = ptElevExp != null ? parseFloat(ptElevExp).toFixed(3) : '';
+    const Z = Number.isFinite(parseFloat(ptElevExp)) ? parseFloat(ptElevExp).toFixed(3) : '';
     const label = p.label || ('P' + (i + 1));
     rows.push([label, E, N, Z]);
   });
