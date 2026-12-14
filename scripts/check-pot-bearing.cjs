@@ -35,6 +35,23 @@ app.whenReady().then(async()=>{const w=new BrowserWindow({show:false,width:1500,
   csvRows.forEach((line,i)=>{const q=line.split(','),p=data.points[i];assert.equal(q[0],p.label);assert.equal(q[1],(data.pier.e-p.ch*Math.cos(a)+p.os*Math.sin(a)).toFixed(3));assert.equal(q[2],(data.pier.n+p.ch*Math.sin(a)+p.os*Math.cos(a)).toFixed(3));assert.equal(q[3],p.z.toFixed(3));});
   assert.equal(await w.webContents.executeJavaScript(`!document.getElementById('s4-axes').hidden`),id==='P-1092');
   if(id==='P-1092'){
+   assert.ok(await w.webContents.executeJavaScript(`document.querySelector('#s4-field').textContent.includes('symmetric 1.700 m')`));
+   const field=await w.webContents.executeJavaScript(`(async()=>{
+     const rows=[...document.querySelectorAll('#s4-field-rows tr')].map(r=>[...r.cells].map(c=>c.textContent));
+     let blob;const old=URL.createObjectURL,click=HTMLAnchorElement.prototype.click;
+     URL.createObjectURL=b=>{blob=b;return 'blob:qa'};HTMLAnchorElement.prototype.click=function(){};
+     try{document.querySelector('#s4-field summary').click();document.querySelector('#s4-field button').click();return {rows,csv:await blob.text()}}finally{URL.createObjectURL=old;HTMLAnchorElement.prototype.click=click}
+   })()`);
+   assert.deepEqual(field.rows.map(r=>r[0]),['S4-LUG1','S4-LUG2','S4-LUG3','S4-LUG4']);
+   assert.deepEqual(field.rows.map(r=>r.slice(1,3).map(Number)),[[.85,0],[0,-.85],[-.85,0],[0,.85]]);
+   assert.equal(field.csv,['Point,E,N',...field.rows.map(r=>[r[0],r[3],r[4]].join(','))].join('\n'));
+   for(let i=0;i<4;i++){
+    const [,dc,ds,e,n]=field.rows[i],opposite=field.rows[(i+2)%4];
+    assert.ok(Math.abs(Math.hypot(e-opposite[3],n-opposite[4])-1.7)<.00015);
+    assert.ok(Math.abs(e-(data.pier.e-dc*Math.cos(a)+(2+Number(ds))*Math.sin(a)))<.00006);
+    assert.ok(Math.abs(n-(data.pier.n+dc*Math.sin(a)+(2+Number(ds))*Math.cos(a)))<.00006);
+   }
+   fs.writeFileSync('/tmp/P1092-S4-Field-1700-Symmetric-EN.csv',field.csv);
    const axes=data.points.slice(4);
    assert.deepEqual(axes.map(p=>[p.label,p.ch,p.os]),[['PBR1',.74,2],['PBR2',0,1.26],['PBR3',-.74,2],['PBR4',0,2.74]]);
    assert.ok(axes.every(p=>p.pointPosition==='upperBoltAxis'&&p.source==='066055-B'&&Math.abs(Math.hypot(p.ch,p.os-2)-.740)<1e-10));

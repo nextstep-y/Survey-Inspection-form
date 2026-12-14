@@ -1570,7 +1570,18 @@ body.br115-work .pier-combo { min-width:0 !important; }
 <div hidden id="s4-axes" style="background:#eef6fb;color:#153c59;padding:8px 12px;font:13px/1.5 Arial">
   <b>P-1092 · S4 upper bolt axes · ST-066055 Rev B</b> &nbsp; 1,480 mm centre to centre · 740 mm radius<br>
   PBR1 +CH &nbsp; / &nbsp; PBR2 −OS &nbsp; / &nbsp; PBR3 −CH &nbsp; / &nbsp; PBR4 +OS.
-  Check E/N at each upper bolt axis. Check RL on the top plate only. Exclude lug edges and lower dowels.
+  Check E/N at each upper bolt axis. Check RL on the top plate only. Exclude lug edges and lower dowels from PBR checks.
+  <details id="s4-field" class="no-print" style="margin-top:8px;padding:8px;background:#fff8e7;color:#613f0a">
+    <summary style="cursor:pointer"><b>S4 · Field measurement · Outer lug midpoints (E/N only)</b></summary>
+    The user confirmed a symmetric 1.700 m outside span along both axes.
+    Lug midpoints are calculated 0.850 m from the S4 design centre along longitudinal (CH) and transverse (OS) axes.
+    These supplementary checks are separate from the ST-066055-B bolt axes.
+    <div style="overflow-x:auto"><table style="width:auto;text-align:right;font-variant-numeric:tabular-nums">
+      <thead><tr><th>Point</th><th>ΔCH (m)</th><th>ΔOS (m)</th><th>E (m)</th><th>N (m)</th></tr></thead>
+      <tbody id="s4-field-rows"></tbody>
+    </table></div>
+    <button type="button" onclick="exportS4Field()">CSV · S4 lug checks only</button>
+  </details>
 </div>
 <!-- ─────────── SURVEY MEASUREMENT TABLE ─────────── -->
 <div class="survey-card" id="survey-card" style="display:none;">
@@ -8700,7 +8711,31 @@ function sortColumnFormPointRows(tbody, work) {
   });
   rows.forEach(row => tbody.appendChild(row));
 }
+function s4FieldChecks(pier) {
+  if (pier?.id !== 'P-1092' || document.getElementById('element').value !== 'Pot Bearing') return [];
+  const {centerCH, centerOS} = getPotBearingPoints(pier).find(p => p.bearing === 'S4');
+  const angle = (pier.deg + pier.min / 60 + pier.sec / 3600) * Math.PI / 180;
+  const radius = 1.700 / 2; // User confirmed symmetric field spans on both axes.
+  return [[radius,0],[0,-radius],[-radius,0],[0,radius]].map(([dc,ds],i) => {
+    const ch = centerCH + dc, os = centerOS + ds;
+    const e = pier.e - ch * Math.cos(angle) + os * Math.sin(angle);
+    const n = pier.n + ch * Math.sin(angle) + os * Math.cos(angle);
+    return ['S4-LUG'+(i+1),dc.toFixed(3),ds.toFixed(3),e.toFixed(4),n.toFixed(4)];
+  });
+}
+function exportS4Field() {
+  const rows = s4FieldChecks(currentPier);
+  if (!rows.length) return;
+  const csv = ['Point,E,N', ...rows.map(([id,,,e,n]) => [id,e,n].join(','))].join('\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'}));
+  a.download = 'P1092-S4-Field-1700-Symmetric-EN.csv';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
 function renderSurveyTable(pier) {
+  document.getElementById('s4-field-rows').innerHTML = s4FieldChecks(pier)
+    .map(row => '<tr>' + row.map(v => '<td style="padding:4px 8px">'+v+'</td>').join('') + '</tr>').join('');
   document.getElementById('s4-axes').hidden=pier?.id!=='P-1092'||document.getElementById('element').value!=='Pot Bearing';
   document.body.classList.toggle('br115-work', BR115Bottom.isWork(document.getElementById('element').value));
   BR115Bottom.prepare(pier);
@@ -9221,6 +9256,7 @@ function toggleHistory() {
 }
 
 function clearForm() {
+  document.getElementById('s4-axes').hidden = true;
   currentPier = null; currentArray = [];
   document.getElementById('pier-input').value = '';
   ['ss19-x-start','ss19-x-end','ss19-y-start','ss19-y-end'].forEach(id => {
