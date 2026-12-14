@@ -8,7 +8,7 @@ app.whenReady().then(async()=>{const w=new BrowserWindow({show:false,width:1500,
   ['P-890',0,2,.122,['S6','S2'],[[1.010,1.090],[1.055,1.420]],[.218,.233]],
   ['P-891',-.925,2.4,.119,['S3','S1'],[[.510,.670],[.535,.850]],[.126,.128]],
   ['P-1091',.925,2.4,.124,['S3','S1'],[[.595,.815],[.630,1.025]],[.143,.147]],
-  ['P-1092',0,2,.120,['S5','S4'],[[1.565,1.250],[1.480,1.480]],[.269,.245]],
+  ['P-1092',0,2,.120,['S5','S4'],[[1.565,1.250],[1.700,1.700]],[.269,.245]],
   ['P-1093',0,2,.120,['S6','S2'],[[1.165,1.275],[1.250,1.675]],[.250,.269]],
   ['P-1094',-.925,2.4,.124,['S3','S1'],[[.595,.815],[.630,1.025]],[.143,.147]]
  ]){
@@ -52,12 +52,16 @@ app.whenReady().then(async()=>{const w=new BrowserWindow({show:false,width:1500,
     assert.ok(Math.abs(n-(data.pier.n+dc*Math.sin(a)+(2+Number(ds))*Math.cos(a)))<.00006);
    }
    fs.writeFileSync('/tmp/P1092-S4-Field-1700-Symmetric-EN.csv',field.csv);
-   const axes=data.points.slice(4);
-   assert.deepEqual(axes.map(p=>[p.label,p.ch,p.os]),[['PBR1',.74,2],['PBR2',0,1.26],['PBR3',-.74,2],['PBR4',0,2.74]]);
-   assert.ok(axes.every(p=>p.pointPosition==='upperBoltAxis'&&p.source==='066055-B'&&Math.abs(Math.hypot(p.ch,p.os-2)-.740)<1e-10));
-   fs.writeFileSync('/tmp/P1092-S4-axes.csv',csvRows.slice(4).join('\n'));
+   const lugs=data.points.slice(4);
+   assert.deepEqual(lugs.map(p=>[p.label,p.ch,p.os]),[['S4-LUG1',.85,2],['S4-LUG2',0,1.15],['S4-LUG3',-.85,2],['S4-LUG4',0,2.85]]);
+   assert.ok(lugs.every(p=>p.pointPosition==='outerLugMidpoint' && p.xySource==='Field measurement' && Math.abs(Math.hypot(p.ch,p.os-2)-.850)<1e-10));
+   field.rows.forEach(([id,,,e,n],i)=>{
+     assert.deepEqual(data.rows[i+4],{n:+n,e:+e});
+     assert.equal(csvRows[i+4].split(',')[0],id);
+   });
+   fs.writeFileSync('/tmp/P1092-S4-main.csv',csvRows.slice(4).join('\n'));
    const plan=await w.webContents.executeJavaScript(`setCanvasViewMode('2d');document.getElementById('pile-canvas').toDataURL()`);
-   fs.writeFileSync('/tmp/P1092-axes.png',Buffer.from(plan.split(',')[1],'base64'));
+   fs.writeFileSync('/tmp/P1092-lugs.png',Buffer.from(plan.split(',')[1],'base64'));
   }
   await w.webContents.executeJavaScript(`setCanvasViewMode('3d');void 0;`);
   for(let tries=0;tries<50;tries++){if(await w.webContents.executeJavaScript(`document.getElementById('pile-canvas').dataset.modelSource==='Blender'`))break;await new Promise(r=>setTimeout(r,100));}
@@ -106,5 +110,5 @@ app.whenReady().then(async()=>{const w=new BrowserWindow({show:false,width:1500,
  await w.webContents.executeJavaScript(`document.getElementById('element').value='Pot Bearing';onPierSelect('P-1049');void 0;`);
  assert.equal(await w.webContents.executeJavaScript('currentArray.length'),0);
  assert.equal(errors.filter(x=>!x.includes('fetch')&&!x.includes('net::')).length,0,errors.join('\n'));
- console.log('PASS: P1092 S5 corners, other side midpoints, CCW, source dimensions, elevations, CSV, 2D/3D and unsupported-pier guard');app.exit(0);
+ console.log('PASS: P1092 S5 corners, S4 lug centres, other side midpoints, CCW, source dimensions, elevations, CSV, 2D/3D and unsupported-pier guard');app.exit(0);
  }catch(e){console.error(e);app.exit(1)}});

@@ -53,7 +53,7 @@ for id,g in source.items():
   # Overall outline/height/center are exact controls. Thickness split and lug
   # widths are illustrative; no inferred anchor/embedment dimensions are used.
   bottom=z-height;plate=height*.20;topplate=height*.18
-  diameter=min(p['width'],p['length'])*.88
+  diameter=1.260 if p.get('pointPosition')=='outerLugMidpoint' else min(p['width'],p['length'])*.88
   def cylinder(name,radius,z0,z1,material):
    bpy.ops.mesh.primitive_cylinder_add(vertices=80,radius=radius,depth=z1-z0,location=(x,y,(z0+z1)/2));o=bpy.context.object;o.name=name;o.data.materials.append(material);o['scope']='External review solid; internal thickness proportions schematic';return o
   cylinder(p['bearing']+' bottom plate',diameter/2,bottom,bottom+plate,steel)
@@ -68,7 +68,7 @@ for id,g in source.items():
     line('Upper bolt axis '+point['label'],[(bx+.065*math.cos(i*math.pi/16),by+.065*math.sin(i*math.pi/16),z+.004) for i in range(33)],ink,.012)
   elif p['bearing']=='S4':
    # Fixed bearing: circular top with four mounting lugs, not a wire square.
-   radius=min(p['width'],p['length'])*.425
+   radius=diameter/2 if p.get('pointPosition')=='outerLugMidpoint' else min(p['width'],p['length'])*.425
    cylinder('S4 circular top',radius,z-topplate,z,steel)
    for axis in [0,1]:
     for sign in [-1,1]:
@@ -84,7 +84,7 @@ for id,g in source.items():
      dx=0 if transverse else sign*p['width']*.43;dy=sign*p['length']*.43 if transverse else 0
      cube('Guide rail '+p['bearing'],(x+dx,y+dy,z-topplate-height*.05),(p['width']*.9 if transverse else p['width']*.06,p['length']*.06 if transverse else p['length']*.9,height*.10),gold)
   for o in list(s.objects):
-   if o.type=='MESH' and (o.name.startswith(p['bearing']) or o.name.startswith('S4 ')):o['source_outline']=p['source'];o['bearing_type']=p['bearing']
+   if o.type=='MESH' and (o.name.startswith(p['bearing']) or o.name.startswith('S4 ')):o['source_outline']=p.get('xySource',p['source']);o['bearing_type']=p['bearing']
   centers.append(Vector((x,y,z)))
  target=sum(centers,Vector())/2+Vector((0,0,-1.3))
  bpy.ops.object.camera_add(location=target+Vector((9,-12,15)));cam=bpy.context.object;cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();cam.data.type='ORTHO';cam.data.ortho_scale=16;s.camera=cam
