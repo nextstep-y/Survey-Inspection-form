@@ -1,3 +1,4 @@
+// C1 upper check at Line of Beam per ST-008167-B and ST-008162/163-B.
 // Generated from inputs/sigcom_c1_whitelist.csv. C1 is a 0.600 x 0.600 m column centered on verified grid intersections.
 window.SIGCOM_C1_COLUMNS = [
   {
@@ -11,7 +12,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 22.247,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -25,8 +26,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454878.551,
         "n": 1678428.968,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-001-02",
@@ -37,8 +38,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454878.467,
         "n": 1678429.562,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-001-03",
@@ -49,8 +50,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454877.873,
         "n": 1678429.478,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-001-04",
@@ -61,8 +62,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454877.957,
         "n": 1678428.884,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -77,7 +78,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 22.247,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -91,8 +92,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454878.099,
         "n": 1678432.136,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-002-02",
@@ -103,8 +104,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454878.015,
         "n": 1678432.73,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-002-03",
@@ -115,8 +116,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454877.421,
         "n": 1678432.646,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-002-04",
@@ -127,8 +128,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454877.505,
         "n": 1678432.052,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -143,7 +144,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 22.247,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -157,8 +158,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454877.146,
         "n": 1678438.819,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-003-02",
@@ -169,8 +170,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454877.061,
         "n": 1678439.413,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-003-03",
@@ -181,8 +182,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454876.467,
         "n": 1678439.328,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-003-04",
@@ -193,8 +194,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454876.552,
         "n": 1678438.734,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -209,7 +210,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 22.247,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -223,8 +224,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454876.193,
         "n": 1678445.501,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-004-02",
@@ -235,8 +236,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454876.108,
         "n": 1678446.095,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-004-03",
@@ -247,8 +248,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454875.514,
         "n": 1678446.01,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-004-04",
@@ -259,8 +260,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454875.599,
         "n": 1678445.416,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -275,7 +276,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 22.247,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -289,8 +290,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454875.275,
         "n": 1678451.936,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-005-02",
@@ -301,8 +302,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454875.19,
         "n": 1678452.53,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-005-03",
@@ -313,8 +314,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454874.596,
         "n": 1678452.445,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-005-04",
@@ -325,8 +326,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454874.681,
         "n": 1678451.851,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -341,7 +342,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 15.65,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -355,8 +356,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454885.082,
         "n": 1678429.9,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-006-02",
@@ -367,8 +368,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454884.997,
         "n": 1678430.494,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-006-03",
@@ -379,8 +380,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454884.403,
         "n": 1678430.409,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-006-04",
@@ -391,8 +392,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454884.488,
         "n": 1678429.815,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -407,7 +408,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 15.65,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -421,8 +422,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454884.63,
         "n": 1678433.068,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-007-02",
@@ -433,8 +434,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454884.546,
         "n": 1678433.662,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-007-03",
@@ -445,8 +446,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454883.952,
         "n": 1678433.577,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-007-04",
@@ -457,8 +458,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454884.036,
         "n": 1678432.983,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -473,7 +474,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 15.65,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -487,8 +488,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454883.677,
         "n": 1678439.75,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-008-02",
@@ -499,8 +500,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454883.592,
         "n": 1678440.344,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-008-03",
@@ -511,8 +512,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454882.998,
         "n": 1678440.26,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-008-04",
@@ -523,8 +524,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454883.083,
         "n": 1678439.666,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -539,7 +540,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 15.65,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -553,8 +554,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454882.724,
         "n": 1678446.433,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-009-02",
@@ -565,8 +566,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454882.639,
         "n": 1678447.027,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-009-03",
@@ -577,8 +578,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454882.045,
         "n": 1678446.942,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-009-04",
@@ -589,8 +590,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454882.13,
         "n": 1678446.348,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -605,7 +606,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 12.5,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -619,8 +620,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454888.667,
         "n": 1678427.078,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-010-02",
@@ -631,8 +632,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454888.582,
         "n": 1678427.672,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-010-03",
@@ -643,8 +644,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454887.988,
         "n": 1678427.587,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-010-04",
@@ -655,8 +656,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454888.073,
         "n": 1678426.993,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -671,7 +672,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 12.5,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -685,8 +686,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454887.749,
         "n": 1678433.513,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-011-02",
@@ -697,8 +698,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454887.664,
         "n": 1678434.107,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-011-03",
@@ -709,8 +710,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454887.07,
         "n": 1678434.022,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-011-04",
@@ -721,8 +722,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454887.155,
         "n": 1678433.428,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -737,7 +738,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 12.5,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -751,8 +752,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454886.795,
         "n": 1678440.195,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-012-02",
@@ -763,8 +764,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454886.711,
         "n": 1678440.789,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-012-03",
@@ -775,8 +776,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454886.117,
         "n": 1678440.704,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-012-04",
@@ -787,8 +788,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454886.201,
         "n": 1678440.11,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -803,7 +804,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 12.5,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -817,8 +818,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454885.842,
         "n": 1678446.878,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-013-02",
@@ -829,8 +830,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454885.757,
         "n": 1678447.472,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-013-03",
@@ -841,8 +842,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454885.163,
         "n": 1678447.387,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-013-04",
@@ -853,8 +854,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454885.248,
         "n": 1678446.793,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -869,7 +870,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 12.5,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -883,8 +884,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454884.924,
         "n": 1678453.312,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-014-02",
@@ -895,8 +896,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454884.839,
         "n": 1678453.906,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-014-03",
@@ -907,8 +908,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454884.245,
         "n": 1678453.822,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-014-04",
@@ -919,8 +920,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454884.33,
         "n": 1678453.228,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -935,7 +936,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 9.65,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -949,8 +950,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454889.617,
         "n": 1678440.598,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-015-02",
@@ -961,8 +962,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454889.532,
         "n": 1678441.192,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-015-03",
@@ -973,8 +974,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454888.938,
         "n": 1678441.107,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-015-04",
@@ -985,8 +986,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454889.023,
         "n": 1678440.513,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1001,7 +1002,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 11.2,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 107.4,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008158-A page 11",
     "status": "user_verified",
     "notes": "Corrected from user review of C1 plan",
@@ -1015,8 +1016,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454888.612,
         "n": 1678436.666,
-        "z": 107.4,
-        "topZ": 107.4
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-016-02",
@@ -1027,8 +1028,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454888.527,
         "n": 1678437.26,
-        "z": 107.4,
-        "topZ": 107.4
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-016-03",
@@ -1039,8 +1040,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454887.933,
         "n": 1678437.176,
-        "z": 107.4,
-        "topZ": 107.4
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-016-04",
@@ -1051,8 +1052,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454888.018,
         "n": 1678436.582,
-        "z": 107.4,
-        "topZ": 107.4
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1067,7 +1068,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 11.2,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008158-A page 11",
     "status": "user_verified",
     "notes": "Added from user review of C1 plan",
@@ -1081,8 +1082,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454887.553,
         "n": 1678444.091,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-017-02",
@@ -1093,8 +1094,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454887.468,
         "n": 1678444.685,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-017-03",
@@ -1105,8 +1106,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454886.874,
         "n": 1678444.6,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-017-04",
@@ -1117,8 +1118,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454886.959,
         "n": 1678444.006,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1133,7 +1134,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 6.55,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1147,8 +1148,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454894.557,
         "n": 1678427.918,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-018-02",
@@ -1159,8 +1160,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454894.472,
         "n": 1678428.512,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-018-03",
@@ -1171,8 +1172,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454893.878,
         "n": 1678428.428,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-018-04",
@@ -1183,8 +1184,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454893.963,
         "n": 1678427.834,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1199,7 +1200,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 6.55,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1213,8 +1214,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454893.639,
         "n": 1678434.353,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-019-02",
@@ -1225,8 +1226,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454893.554,
         "n": 1678434.947,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-019-03",
@@ -1237,8 +1238,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454892.96,
         "n": 1678434.862,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-019-04",
@@ -1249,8 +1250,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454893.045,
         "n": 1678434.268,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1265,7 +1266,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 6.55,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1279,8 +1280,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454892.686,
         "n": 1678441.036,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-020-02",
@@ -1291,8 +1292,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454892.601,
         "n": 1678441.63,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-020-03",
@@ -1303,8 +1304,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454892.007,
         "n": 1678441.545,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-020-04",
@@ -1315,8 +1316,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454892.092,
         "n": 1678440.951,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1331,7 +1332,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 6.55,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1345,8 +1346,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454891.732,
         "n": 1678447.718,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-021-02",
@@ -1357,8 +1358,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454891.648,
         "n": 1678448.312,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-021-03",
@@ -1369,8 +1370,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454891.054,
         "n": 1678448.227,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-021-04",
@@ -1381,8 +1382,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454891.138,
         "n": 1678447.633,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1397,7 +1398,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 6.55,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1411,8 +1412,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454890.814,
         "n": 1678454.153,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-022-02",
@@ -1423,8 +1424,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454890.73,
         "n": 1678454.747,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-022-03",
@@ -1435,8 +1436,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454890.136,
         "n": 1678454.662,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-022-04",
@@ -1447,8 +1448,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454890.22,
         "n": 1678454.068,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1463,7 +1464,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 0.0,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1477,8 +1478,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454901.041,
         "n": 1678428.843,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-023-02",
@@ -1489,8 +1490,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454900.957,
         "n": 1678429.437,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-023-03",
@@ -1501,8 +1502,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454900.363,
         "n": 1678429.353,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-023-04",
@@ -1513,8 +1514,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454900.447,
         "n": 1678428.759,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1529,7 +1530,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 0.0,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1543,8 +1544,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454900.123,
         "n": 1678435.278,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-024-02",
@@ -1555,8 +1556,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454900.039,
         "n": 1678435.872,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-024-03",
@@ -1567,8 +1568,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454899.445,
         "n": 1678435.787,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-024-04",
@@ -1579,8 +1580,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454899.529,
         "n": 1678435.193,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1595,7 +1596,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 0.0,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1609,8 +1610,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454899.17,
         "n": 1678441.961,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-025-02",
@@ -1621,8 +1622,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454899.085,
         "n": 1678442.555,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-025-03",
@@ -1633,8 +1634,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454898.491,
         "n": 1678442.47,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-025-04",
@@ -1645,8 +1646,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454898.576,
         "n": 1678441.876,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1661,7 +1662,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 0.0,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1675,8 +1676,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454898.217,
         "n": 1678448.643,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-026-02",
@@ -1687,8 +1688,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454898.132,
         "n": 1678449.237,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-026-03",
@@ -1699,8 +1700,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454897.538,
         "n": 1678449.152,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-026-04",
@@ -1711,8 +1712,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454897.623,
         "n": 1678448.558,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   },
@@ -1727,7 +1728,7 @@ window.SIGCOM_C1_COLUMNS = [
     "centerLocalY": 0.0,
     "widthX": 0.6,
     "widthY": 0.6,
-    "topZ": 106.9,
+    "topZ": 110.8,
     "source": "NSCR-ITD-N03-CRKSTN-DWG-ST-008157-B page 10",
     "status": "verified",
     "notes": "Foundation layout plan C1 label",
@@ -1741,8 +1742,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454897.299,
         "n": 1678455.078,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-027-02",
@@ -1753,8 +1754,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": -0.3,
         "e": 454897.214,
         "n": 1678455.672,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-027-03",
@@ -1765,8 +1766,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454896.62,
         "n": 1678455.587,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       },
       {
         "label": "C1-027-04",
@@ -1777,8 +1778,8 @@ window.SIGCOM_C1_COLUMNS = [
         "yOffset": 0.3,
         "e": 454896.705,
         "n": 1678454.993,
-        "z": 106.9,
-        "topZ": 106.9
+        "z": 110.8,
+        "topZ": 110.8
       }
     ]
   }

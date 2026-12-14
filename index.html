@@ -1812,14 +1812,14 @@ body.br115-work .pier-combo { min-width:0 !important; }
 <script src="assets/br115-bottom.js?v=20261208-precamber-1"></script>
 <script src="assets/pilecap_ch_os_overrides.js"></script>
 <script src="assets/clark-station-data.js"></script>
-<script src="assets/clark-station-beam-data.js"></script>
+<script src="assets/clark-station-beam-data.js?v=20261214"></script>
 <script src="assets/clark-concourse-floor-data.js"></script>
 <script src="assets/clark-grade-x01-x02-data.js"></script>
 <script src="assets/clark-station-quality.js"></script>
 <script src="assets/sigcom-clark-data.js"></script>
 <script src="assets/sigcom-pile-data.js"></script>
 <script src="assets/sigcom-fg1-data.js"></script>
-<script src="assets/sigcom-c1-data.js"></script>
+<script src="assets/sigcom-c1-data.js?v=20261214"></script>
 <script src="assets/sigcom-sca-data.js"></script>
 <script src="assets/sigcom-w25-data.js"></script>
 <script src="assets/bearing-blender-manifest.js?v=20261027-special-levels"></script>
@@ -3149,6 +3149,7 @@ const DEFAULT_ELEMENT_OPTIONS = [
   'Other',
 ];
 
+const B100_WORKS = ['B100 Top', 'B100 Soffit'];
 const CLARK_ELEMENT_OPTIONS = [
   ...(Array.isArray(window.CLARK_WORK_GROUPS) ? window.CLARK_WORK_GROUPS : [
   'Column Type C',
@@ -3157,7 +3158,7 @@ const CLARK_ELEMENT_OPTIONS = [
   'W25 / Wall',
   'Pile cap',
   'Future / Other',
-  ]),
+  ]).flatMap(w => w === 'Beam' ? B100_WORKS : [w]),
 ].filter((value, index, array) => array.indexOf(value) === index);
 
 const SIGCOM_ELEMENT_OPTIONS = [
@@ -3301,6 +3302,7 @@ function clarkElementGroups() {
 
 function clarkElementsForWork(work = currentClarkWorkGroup()) {
   const all = clarkElementGroups();
+  if (isClarkStationMode() && B100_WORKS.includes(work)) return all.filter(e => e.type === 'B100');
   if (currentClarkElementOptions().includes(work)) return all.filter(e => e.group === work);
   return [];
 }
@@ -3605,7 +3607,7 @@ function buildSS19Selection(value) {
 const CLARK_STATION_GRID_WORKS = [
   'Column Type C',
   'Stiffener Column',
-  'Beam',
+  ...B100_WORKS,
   'Concourse Floor & Block Out',
 ];
 
@@ -3614,7 +3616,7 @@ function isClarkStationGridWork(work = document.getElementById('element')?.value
 }
 
 function clarkStationUsesConcourseGrid(work = currentClarkWorkGroup()) {
-  return ['Beam', 'W25 / Wall', 'Pile cap', 'Concourse Floor & Block Out'].includes(work);
+  return [...B100_WORKS, 'W25 / Wall', 'Pile cap', 'Concourse Floor & Block Out'].includes(work);
 }
 
 function clarkStationGridAxes(work = currentClarkWorkGroup()) {
@@ -3636,6 +3638,7 @@ function clarkStationYLabels(work = currentClarkWorkGroup()) {
 }
 
 function clarkStationDefaultGridRange(work = currentClarkWorkGroup()) {
+  if (B100_WORKS.includes(work)) return 'X01-X02 / Y02';
   if (!clarkStationUsesConcourseGrid(work)) return 'T01-T04 / A01-A02';
   return work === 'Concourse Floor & Block Out' ? 'X01-X06 / Y01-Y02' : 'X01-X02 / Y01-Y02';
 }
@@ -3753,7 +3756,7 @@ function clarkStationCanvasGridProjection(point, work = currentClarkWorkGroup())
 
 function clarkStationElementBounds(elementId, work = currentClarkWorkGroup()) {
   const pts = clarkPointMaster().filter(p => p.element === elementId);
-  let projected = pts.map(p => ({ ch: Number(p.ch), os: Number(p.os) }))
+  let projected = pts.map(p => ({ ch: Number(p.ch ?? p.gridCh), os: Number(p.os ?? p.gridOs) }))
     .filter(p => Number.isFinite(p.ch) && Number.isFinite(p.os));
   if (!projected.length && !clarkStationUsesConcourseGrid(work)) {
     projected = pts.map(clarkStationCoordinateGridProjection).filter(Boolean);
@@ -3786,8 +3789,13 @@ function clarkStationSelectedGridElements(parsed, work = currentClarkWorkGroup()
   return clarkElementsForWork(work)
     .map(item => ({ ...item, bounds: clarkStationElementBounds(item.id, work) }))
     .filter(item => item.bounds)
-    .filter(item => item.bounds.maxCh >= xMin - tolerance && item.bounds.minCh <= xMax + tolerance && item.bounds.maxOs >= yMin - tolerance && item.bounds.minOs <= yMax + tolerance)
-    .sort((a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }));
+    // Y02 identifies the entire four-part frame, including corners on either side.
+    .filter(item => item.type === 'B100'
+      ? item.grid === 'GL:X01-X02 / Y02' && range.startIdx === 0 && range.endIdx >= 1 && range.selectedYLines.includes('Y02')
+      : item.bounds.maxCh >= xMin - tolerance && item.bounds.minCh <= xMax + tolerance && item.bounds.maxOs >= yMin - tolerance && item.bounds.minOs <= yMax + tolerance)
+    .sort((a, b) => B100_WORKS.includes(work)
+      ? a.bounds.points[0].label.localeCompare(b.bounds.points[0].label)
+      : a.id.localeCompare(b.id, undefined, { numeric: true }));
 }
 
 function clarkStationGridPointsForElements(elements, base) {
@@ -3809,7 +3817,7 @@ function clarkStationGridPointsForElements(elements, base) {
         edge: p.edge,
         e: Number(p.e),
         n: Number(p.n),
-        z: Number(p.z),
+        z: Number(work === 'B100 Soffit' ? p.bottomZ : p.z),
         dwg: p.dwg,
         rev: p.rev,
         gridCh: Number.isFinite(Number(gridProjection?.ch)) ? Number(gridProjection.ch.toFixed(4)) : null,
@@ -3919,6 +3927,7 @@ function buildClarkStationGridSelection(value) {
     pierDim: parsed.display,
     seismic: '',
     bearing: '',
+    drawingText: B100_WORKS.includes(work) ? base.dwg : undefined,
     dwg: base.dwg || 'NSCR-ITD-N03-CRKSTN-DWG-A-001067',
     rev: base.rev || 'B',
     points,
@@ -4329,8 +4338,8 @@ function buildSigcomGridSelection(value) {
     pierDim: parsed.display,
     seismic: '',
     bearing: '',
-    dwg: 'NSCR-ITD-N03-CRKSTN-DWG-ST-008283',
-    rev: 'C',
+    dwg: work === 'C1' ? 'NSCR-ITD-N03-CRKSTN-DWG-ST-008167' : 'NSCR-ITD-N03-CRKSTN-DWG-ST-008283',
+    rev: work === 'C1' ? 'B' : 'C',
     points,
   };
 }
@@ -5377,6 +5386,12 @@ function onPierSelect(pierId) {
   const pier = isSubstationMode()
     ? buildSS19Selection(pierId)
     : (isClarkSigcomGridWork() ? buildSigcomGridSelection(pierId) : (isClarkStationGridWork() ? buildClarkStationGridSelection(pierId) : (isClarkMode() ? buildClarkStationSelection(pierId) : PIERS_RAW[pierId])));
+  if (!pier && isClarkStationMode() && B100_WORKS.includes(currentClarkWorkGroup())) {
+    currentPier = null;
+    currentArray = [];
+    clearForm();
+    return;
+  }
   if (!pier) return;
   if (isSubstationPier(pier)) {
     if (pi) pi.value = pier.gridRange;
@@ -5537,6 +5552,8 @@ const TOLERANCE_MAP = {
   'Column Type C': 'Tolerance: ±0.005 m',
   'Stiffener Column': 'Tolerance: ±0.005 m',
   'Beam': 'Tolerance: ±0.005 m',
+  'B100 Top': 'Tolerance: ±0.005 m',
+  'B100 Soffit': 'Tolerance: ±0.005 m',
   'Beam FG1': 'Tolerance: ±0.005 m',
   'C1': 'Tolerance: ±0.005 m',
   'Wall Footing': 'Tolerance: ±0.005 m',
@@ -5627,8 +5644,15 @@ function onWorkChange() {
       if (ss19Controls) ss19Controls.style.display = 'grid';
       if (btn) btn.setAttribute('aria-label', 'Show Clark Station grid line list');
       populateClarkStationGridLists();
-      const gridRange = currentPier?.gridRange || input?.value || clarkStationDefaultGridRange(work);
+      const gridRange = B100_WORKS.includes(work) ? clarkStationDefaultGridRange(work)
+        : currentPier?.gridRange || input?.value || clarkStationDefaultGridRange(work);
       const nextPier = buildClarkStationGridSelection(gridRange);
+      if (!nextPier) {
+        currentPier = null;
+        currentArray = [];
+        clearForm();
+        return;
+      }
       if (nextPier) {
         currentPier = nextPier;
         if (input) input.value = nextPier.gridRange;
@@ -5663,7 +5687,7 @@ function onWorkChange() {
   const tbl = document.getElementById('survey-table');
   if (tbl) { tbl.style.tableLayout = 'fixed'; tbl.style.width = '100%'; }
   if (currentPier) {
-    if (isSubstationPier(currentPier)) renderPierInfo(currentPier);
+    if (isSubstationPier(currentPier) || isClarkStationElement(currentPier)) renderPierInfo(currentPier);
     renderSurveyTable(currentPier);
     updateITP();
     showAll();
@@ -5720,7 +5744,7 @@ function renderPierInfo(pier) {
     const isReferenceAxis = renderPts.some(p => String(p.edge || '').includes('REFERENCE_ONLY'));
     const scheduleText = [pier.scheduleAmm, pier.scheduleBmm, pier.scheduleDmm].every(Number.isFinite)
       ? `A ${pier.scheduleAmm} / B ${pier.scheduleBmm} / D ${pier.scheduleDmm} mm` : '—';
-    const _dwgVal = `${pier.dwg} / Rev.${pier.rev}`;
+    const _dwgVal = pier.drawingText || `${pier.dwg} / Rev.${pier.rev}`;
     const _dwgEl = document.getElementById('dwg-display');
     if (_dwgEl) _dwgEl.textContent = _dwgVal;
     const _wiDwg = document.getElementById('wi-drawing');
@@ -5762,8 +5786,9 @@ function renderPierInfo(pier) {
         <div class="info-value highlight">${pointCount}</div>
       </div>
       <div class="info-cell">
-        <div class="info-label">Elevation Design (m)</div>
+        <div class="info-label">${work === 'C1' ? 'C1 · Line of Beam' : B100_WORKS.includes(work) ? work : 'Elevation Design'} (m)</div>
         <div class="info-value highlight">${zText}</div>
+        ${B100_WORKS.includes(work) ? '<small>Top 106.300 − depth 1.000 = soffit 105.300 m. CAD E/N · Confirm FG22 and sloping girder boundaries before setting out.</small>' : ''}
       </div>
       ${work === 'Foundation Girder' ? `<div class="info-cell">
         <div class="info-label">Schedule Dimensions (${pier.scheduleSource || 'source pending'})</div>
@@ -7108,6 +7133,12 @@ function drawClarkStationArray(ctx, W, H, pier, pts) {
 
   pathsByElement.forEach(pathPts => {
     if (pathPts.length < 2) return;
+    if (B100_WORKS.includes(work)) {
+      const cx = pathPts.reduce((sum, p) => sum + sx(p), 0) / pathPts.length;
+      const cy = pathPts.reduce((sum, p) => sum + sy(p), 0) / pathPts.length;
+      const angle = p => Math.atan2(sy(p) - cy, sx(p) - cx);
+      pathPts.sort((a, b) => angle(a) - angle(b));
+    }
     ctx.beginPath();
     pathPts.forEach((p, idx) => {
       const x = sx(p), y = sy(p);
